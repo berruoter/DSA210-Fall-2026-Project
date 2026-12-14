@@ -1,0 +1,459 @@
+Name,Year,tmdb_id,genres,runtime,match_note,tone,is_horror,is_feature,release_date,lang,popularity,vote_count,vote_average,collection_id
+A Clockwork Orange,1971,185.0,Science Fiction|Crime,137.0,,other,False,True,1971-10-28,en,15.68,14432,8.2,
+Uncut Gems,2019,473033.0,Drama|Thriller|Crime,136.0,,serious,False,True,2019-12-13,en,9.39,5788,7.172,
+The Invention of Lying,2009,23082.0,Comedy|Fantasy|Romance,100.0,,light,False,True,2009-10-02,en,5.63,2478,6.2,
+American Psycho,2000,1359.0,Thriller|Drama|Crime,102.0,,serious,False,True,2000-04-13,en,16.87,13139,7.4,86105
+Hubie Halloween,2020,617505.0,Comedy|Mystery,102.0,,light,False,True,2020-10-07,en,4.9,1885,5.876,
+Mona Lisa Smile,2003,11820.0,Drama|History|Romance,117.0,,serious,False,True,2003-12-19,en,4.99,1973,6.908,
+Freedom Writers,2007,1646.0,Crime|Drama,123.0,,serious,False,True,2007-01-05,en,5.74,2540,7.925,
+Rosemary's Baby,1968,805.0,Drama|Horror|Thriller,138.0,,serious,True,True,1968-06-12,en,8.35,4628,7.816,264338
+Before Sunset,2004,80.0,Drama|Romance,80.0,,serious,False,True,2004-06-16,en,7.97,4048,7.817,123800
+Before Midnight,2013,132344.0,Romance|Drama,109.0,,serious,False,True,2013-04-05,en,5.6,2885,7.5,123800
+The Shape of Water,2017,399055.0,Drama|Fantasy|Romance,123.0,,serious,False,True,2017-12-01,en,12.1,13292,7.225,
+Spider-Man: Into the Spider-Verse,2018,324857.0,Animation|Action|Adventure|Science Fiction,117.0,,light,False,True,2018-12-06,en,37.13,18430,8.404,573436
+Tallulah,2016,353571.0,Drama|Comedy,111.0,,light,False,True,2016-06-02,en,1.61,783,6.685,
+47 Meters Down: Uncaged,2019,480105.0,Horror|Thriller,90.0,,other,True,True,2019-08-15,en,4.17,1591,5.702,635922
+Love and Monsters,2020,590223.0,Adventure|Comedy|Fantasy,109.0,,light,False,True,2020-10-16,en,6.95,4725,7.256,
+12 Feet Deep,2017,459928.0,Thriller|Horror,85.0,,other,True,True,2018-11-08,en,2.35,348,5.953,
+The Evil Dead,1981,764.0,Horror,85.0,,other,True,True,1983-01-16,en,12.6,4874,7.258,1960
+Pan's Labyrinth,2006,1417.0,Fantasy|Drama|War,118.0,,serious,False,True,2006-10-11,es,16.28,12012,7.769,
+Moonrise Kingdom,2012,83666.0,Comedy|Drama|Romance,94.0,,light,False,True,2012-05-16,en,7.51,6627,7.678,
+Run,2020,546121.0,Thriller|Horror|Drama,90.0,,serious,True,True,2020-11-20,en,7.33,3057,7.191,
+The Others,2001,1933.0,Horror|Mystery|Thriller,101.0,,other,True,True,2001-08-02,en,11.98,7636,7.62,
+The Boys in the Band,2020,597156.0,Drama,122.0,,serious,False,True,2020-09-30,en,2.42,480,6.733,
+The Circle,2017,339988.0,Drama|Thriller|Science Fiction,110.0,,serious,False,True,2017-04-27,en,5.57,4712,5.531,
+Westworld,1973,2362.0,Adventure|Science Fiction|Western,89.0,,other,False,True,1973-08-15,en,4.77,1569,6.78,166698
+Yesterday,2019,515195.0,Comedy|Fantasy|Music|Romance,116.0,,light,False,True,2019-06-26,en,6.27,4447,6.682,
+Rebecca,2020,505379.0,Romance|Drama|Mystery|Thriller,123.0,,serious,False,True,2020-10-16,en,3.43,1219,6.3,
+Grease,1978,621.0,Romance|Comedy,110.0,,light,False,True,1978-06-16,en,14.16,7965,7.359,86083
+Fight Club,1999,550.0,Drama|Thriller,139.0,,serious,False,True,1999-10-15,en,44.9,33585,8.438,
+Promising Young Woman,2020,582014.0,Thriller|Crime|Drama,114.0,,serious,False,True,2020-12-13,en,7.87,3984,7.363,
+The Prestige,2006,1124.0,Drama|Mystery|Science Fiction,131.0,,serious,False,True,2006-10-19,en,27.22,18641,8.214,
+The Wolf of Wall Street,2013,106646.0,Crime|Drama|Comedy,180.0,,light,False,True,2013-12-25,en,33.25,27146,8.026,
+Halloween Kills,2021,610253.0,Horror|Thriller,105.0,,other,True,True,2021-10-14,en,7.62,3087,6.398,91361
+Annabelle: Creation,2017,396422.0,Horror,110.0,,other,True,True,2017-08-03,en,9.63,6198,6.609,402074
+The Invisible Man,2020,570670.0,Thriller|Science Fiction|Horror,124.0,,other,True,True,2020-02-26,en,9.8,6626,7.076,
+Beautiful Boy,2018,451915.0,Drama,121.0,,serious,False,True,2018-10-12,en,6.97,3049,7.563,
+Dirty Dancing,1987,88.0,Drama|Music|Romance,100.0,,light,False,True,1987-08-21,en,13.77,6805,7.316,86058
+Bram Stoker's Dracula,1992,6114.0,Romance|Horror,128.0,,other,True,True,1992-11-13,en,13.67,6114,7.44,
+Gone Girl,2014,210577.0,Mystery|Thriller|Drama,149.0,,serious,False,True,2014-10-01,en,24.2,20838,7.89,
+Twilight,2008,8966.0,Fantasy|Drama|Romance,122.0,,serious,False,True,2008-11-20,en,21.06,14964,6.269,33514
+The Conjuring,2013,138843.0,Horror|Thriller,112.0,,other,True,True,2013-07-18,en,18.87,13389,7.543,313086
+Red Notice,2021,512195.0,Action|Comedy|Crime,118.0,,light,False,True,2021-11-04,en,11.14,6834,6.7,
+A Simple Favor,2018,484247.0,Thriller|Comedy|Mystery,117.0,,other,False,True,2018-09-13,en,12.07,4777,6.632,975201
+The Suicide Squad,2021,436969.0,Action|Comedy|Adventure,132.0,,light,False,True,2021-07-28,en,18.16,10183,7.429,531242
+Jennifer's Body,2009,19994.0,Horror|Comedy,107.0,,other,True,True,2009-09-18,en,10.83,4550,6.0,1799552
+Gunpowder Milkshake,2021,574060.0,Action|Crime|Thriller,114.0,,other,False,True,2021-07-14,en,5.01,1260,6.251,848375
+Fifty Shades of Grey,2015,216015.0,Drama|Romance|Thriller,125.0,,serious,False,True,2015-02-11,en,18.51,12679,5.847,344830
+Host,2020,723072.0,Horror,57.0,,other,True,True,2020-09-10,en,5.51,1399,6.572,
+A Quiet Place Part II,2020,520763.0,Science Fiction|Thriller|Horror,97.0,,other,True,True,2021-05-21,en,11.88,7866,7.421,521226
+The Babadook,2014,242224.0,Drama|Horror,94.0,,serious,True,True,2014-05-22,en,9.34,6693,6.536,
+Hotel Transylvania: Transformania,2022,585083.0,Animation|Comedy|Family|Adventure|Fantasy,92.0,,light,False,True,2022-01-31,en,10.66,3183,7.027,185103
+Don't Breathe 2,2021,482373.0,Thriller|Horror,98.0,,other,True,True,2021-08-12,en,5.73,2984,6.944,748919
+Last Night in Soho,2021,576845.0,Horror|Mystery|Thriller,116.0,,other,True,True,2021-10-09,en,9.56,4164,7.251,
+Ready or Not,2019,567609.0,Horror|Comedy,96.0,,other,True,True,2019-08-21,en,14.39,6112,7.092,1267164
+About Time,2013,122906.0,Drama|Romance|Fantasy,123.0,,serious,False,True,2013-06-27,en,15.58,9759,7.898,
+Ocean's Eight,2018,402900.0,Crime|Comedy|Action,111.0,,light,False,True,2018-06-07,en,13.21,9158,6.937,
+Climax,2018,507076.0,Drama|Horror|Music,97.0,,other,True,True,2018-09-19,fr,5.39,2464,7.018,
+Assassination Nation,2018,446101.0,Thriller|Horror|Comedy,108.0,,other,True,True,2018-09-21,en,5.04,932,6.217,
+Interstellar,2014,157336.0,Adventure|Drama|Science Fiction,169.0,,serious,False,True,2014-11-04,en,70.94,42249,8.5,
+The Impossible,2012,80278.0,Drama|Thriller|History,113.0,,serious,False,True,2012-09-09,en,8.06,6969,7.378,
+D@bbe 4: The Possession,2013,254712.0,Horror|Thriller|Fantasy,134.0,,other,True,True,2013-08-02,tr,2.2,95,6.316,529533
+Ocean's Eleven,2001,161.0,Thriller|Crime,116.0,,other,False,True,2001-12-07,en,18.62,13233,7.471,304
+The Florida Project,2017,394117.0,Drama,112.0,,serious,False,True,2017-10-06,en,6.75,3272,7.426,
+In Time,2011,49530.0,Action|Thriller|Science Fiction,109.0,,other,False,True,2011-10-27,en,15.28,12672,6.97,
+Taxi Driver,1976,103.0,Crime|Drama,114.0,,serious,False,True,1976-02-09,en,18.3,14144,8.114,
+Kill Bill: Vol. 1,2003,24.0,Action|Crime,111.0,,other,False,True,2003-10-10,en,22.65,19875,7.969,2883
+The Breakfast Club,1985,2108.0,Comedy|Drama,98.0,,light,False,True,1985-02-15,en,10.25,8905,7.711,
+The Adam Project,2022,696806.0,Adventure|Science Fiction|Comedy,106.0,,light,False,True,2022-03-11,en,10.39,5336,6.973,
+The Neon Demon,2016,301365.0,Horror|Thriller,118.0,,other,True,True,2016-06-08,en,7.83,4106,6.482,
+Fresh,2022,787752.0,Horror|Thriller|Comedy,114.0,,other,True,True,2022-03-03,en,6.0,2036,6.935,
+The Night House,2020,547565.0,Horror|Mystery,107.0,,other,True,True,2021-07-15,en,6.59,1496,6.551,
+The Strangers,2008,10665.0,Horror,86.0,,other,True,True,2008-05-29,en,6.15,2817,6.115,487765
+What Happens in Vegas,2008,9029.0,Comedy|Romance,99.0,,light,False,True,2008-05-07,en,6.49,3460,6.126,
+What to Expect When You're Expecting,2012,76494.0,Romance|Comedy|Drama,110.0,,light,False,True,2012-05-17,en,4.15,1901,6.007,
+What's Your Number?,2011,63492.0,Comedy|Romance,106.0,,light,False,True,2011-09-30,en,6.33,2508,6.462,
+The Ugly Truth,2009,20943.0,Comedy|Romance,96.0,,light,False,True,2009-07-24,en,6.0,3920,6.506,
+The Girl Next Door,2004,10591.0,Comedy|Romance,110.0,,light,False,True,2004-04-09,en,13.1,4308,6.753,
+The Map of Tiny Perfect Things,2021,672647.0,Fantasy|Romance,99.0,,light,False,True,2021-02-12,en,4.03,950,7.1,
+A Perfect Pairing,2022,934761.0,Comedy|Romance,101.0,,light,False,True,2022-05-19,en,1.95,628,6.803,
+The Perfect Man,2005,15648.0,Comedy|Drama|Family|Romance,100.0,,light,False,True,2005-06-17,en,3.22,834,6.2,
+Love Wedding Repeat,2020,624808.0,Comedy|Romance,100.0,,light,False,True,2020-04-10,en,1.93,738,5.657,
+Matilda,1996,10830.0,Comedy|Family|Fantasy,98.0,,light,False,True,1996-08-02,en,12.67,5076,7.193,
+The Hating Game,2021,603661.0,Drama|Comedy|Romance,102.0,,light,False,True,2021-12-09,en,4.65,1285,7.242,
+Love Hard,2021,734265.0,Comedy|Romance,105.0,,light,False,True,2021-11-05,en,4.88,1682,6.917,
+Creep,2014,250574.0,Horror|Thriller,78.0,,other,True,True,2014-03-08,en,5.04,1797,6.417,488990
+Creep 2,2017,396493.0,Horror|Thriller,80.0,,other,True,True,2017-10-06,en,3.27,992,6.362,488990
+Encanto,2021,568124.0,Animation|Comedy|Family|Fantasy,102.0,,light,False,True,2021-11-24,en,19.0,10566,7.558,1451277
+Cry-Baby,1990,9768.0,Comedy|Romance,85.0,,light,False,True,1990-04-06,en,4.6,1628,6.5,
+Uncharted,2022,335787.0,Action|Adventure|Mystery,116.0,,other,False,True,2022-02-10,en,15.05,7383,6.847,1216426
+Turning Red,2022,508947.0,Animation|Family|Comedy|Fantasy,100.0,,light,False,True,2022-03-10,en,15.29,6182,7.31,
+27 Dresses,2008,6557.0,Comedy|Romance,111.0,,light,False,True,2008-01-10,en,9.36,3564,6.451,
+The Devil Wears Prada,2006,350.0,Drama|Comedy,109.0,,light,False,True,2006-06-29,en,24.59,14545,7.4,1314623
+High School Musical,2006,10947.0,Comedy|Family|TV Movie|Music|Romance,98.0,,light,False,True,2006-01-20,en,5.84,4905,6.542,87253
+High School Musical 2,2007,13649.0,Comedy|Family|TV Movie,111.0,,light,False,True,2007-08-17,en,4.89,3952,6.499,87253
+Friday the 13th,1980,4488.0,Horror,95.0,,other,True,True,1980-05-09,en,9.79,3650,6.39,9735
+Mamma Mia!,2008,11631.0,Comedy|Romance,108.0,,light,False,True,2008-07-03,en,10.76,7282,6.955,458558
+Midsommar,2019,530385.0,Horror|Drama|Mystery,147.0,,serious,True,True,2019-07-03,en,18.47,8731,7.142,
+Neighbors,2014,195589.0,Comedy,97.0,,light,False,True,2014-05-08,en,7.06,7549,6.175,400700
+Wet Hot American Summer,2001,2171.0,Comedy,97.0,,light,False,True,2001-07-27,en,3.78,952,6.252,
+Jumanji: Welcome to the Jungle,2017,353486.0,Adventure|Comedy|Fantasy,119.0,,light,False,True,2017-12-20,en,15.75,15036,6.824,495527
+Insidious,2010,49018.0,Horror|Thriller,102.0,,other,True,True,2011-03-31,en,10.52,7833,6.957,228446
+Safe Haven,2013,112949.0,Romance|Thriller,115.0,,other,False,True,2013-02-07,en,5.01,2501,7.221,
+Annabelle Comes Home,2019,521029.0,Horror|Fantasy,106.0,,other,True,True,2019-06-26,en,9.76,4009,6.39,402074
+Sinister,2012,82507.0,Horror|Thriller|Mystery,110.0,,other,True,True,2012-10-04,en,11.77,6399,6.873,357173
+Orphan: First Kill,2022,760161.0,Horror|Thriller,99.0,,other,True,True,2022-07-27,en,5.94,2408,6.576,760193
+Cashback,2006,12225.0,Drama|Comedy|Romance,102.0,,light,False,True,2007-01-17,en,4.2,1493,6.952,
+The Black Phone,2021,756999.0,Horror|Thriller,103.0,,other,True,True,2022-06-16,en,9.64,6275,7.494,1197140
+Drag Me to Hell,2009,16871.0,Horror|Thriller,99.0,,other,True,True,2009-05-27,en,7.41,4335,6.5,
+Orphan,2009,21208.0,Horror|Thriller,123.0,,other,True,True,2009-07-24,en,9.3,5891,6.99,760193
+X,2022,760104.0,Horror,106.0,,other,True,True,2022-03-17,en,30.33,4309,6.684,950289
+The Purge,2013,158015.0,Science Fiction|Horror|Thriller,85.0,,other,True,True,2013-05-31,en,9.15,9179,6.2,256322
+Do Revenge,2022,762968.0,Comedy|Thriller|Romance,118.0,,other,False,True,2022-09-14,en,4.71,1076,6.372,
+No One Gets Out Alive,2021,740925.0,Horror|Mystery|Thriller,85.0,,other,True,True,2021-09-29,en,3.29,794,5.819,
+Nope,2022,762504.0,Horror|Science Fiction|Thriller,130.0,,other,True,True,2022-07-20,en,13.39,5416,6.8,
+Texas Chainsaw Massacre,2022,632727.0,Horror,83.0,,other,True,True,2022-02-18,en,7.16,1769,5.153,111751
+Malignant,2021,619778.0,Horror|Mystery|Action,111.0,,other,True,True,2021-09-01,en,6.79,2829,6.729,
+Cinderella,2015,150689.0,Romance|Fantasy|Family|Drama,105.0,,light,False,True,2015-03-06,en,16.79,7594,6.827,
+The Help,2011,50014.0,Drama,146.0,,serious,False,True,2011-08-09,en,12.6,9476,8.2,
+Big Fish,2003,587.0,Adventure|Fantasy|Drama,125.0,,serious,False,True,2003-12-10,en,10.81,8111,7.745,
+Don't Worry Darling,2022,619730.0,Science Fiction|Mystery|Thriller,123.0,,other,False,True,2022-09-21,en,8.98,3186,6.751,
+Not Okay,2022,838330.0,Comedy|Drama,103.0,,light,False,True,2022-07-29,en,2.91,543,6.229,
+The Favourite,2018,375262.0,History|Comedy|Drama,120.0,,light,False,True,2018-11-23,en,8.93,6179,7.481,
+Little Miss Sunshine,2006,773.0,Comedy|Drama,102.0,,light,False,True,2006-07-26,en,8.15,8293,7.693,
+Bodies Bodies Bodies,2022,520023.0,Comedy|Mystery|Horror,94.0,,other,True,True,2022-08-05,en,5.12,1615,6.144,
+Barbie as The Princess & the Pauper,2004,15165.0,Animation|Family|Comedy,86.0,,light,False,True,2004-09-28,en,6.78,1571,7.5,
+Smile,2022,882598.0,Horror|Mystery,115.0,,other,True,True,2022-09-23,en,15.54,4464,6.661,1100788
+Persuasion,2022,820912.0,Romance|Drama|Comedy,108.0,,light,False,True,2022-07-01,en,3.87,701,6.074,
+Roald Dahl's The Witches,2020,531219.0,Comedy|Fantasy|Family,104.0,,light,False,True,2020-10-26,en,7.94,3106,6.331,
+Final Destination,2000,9532.0,Horror,98.0,,other,True,True,2000-03-17,en,11.94,7182,6.653,8864
+Final Destination 2,2003,9358.0,Horror|Mystery,90.0,,other,True,True,2003-01-31,en,10.4,5196,6.327,8864
+Final Destination 3,2006,9286.0,Horror|Mystery,92.0,,other,True,True,2006-02-09,en,10.39,4885,6.169,8864
+The Final Destination,2009,19912.0,Horror|Mystery,82.0,,other,True,True,2009-08-26,en,10.07,4182,5.6,8864
+Final Destination 5,2011,55779.0,Horror|Mystery,91.0,,other,True,True,2011-08-12,en,9.53,4378,6.165,8864
+The Princess Diaries,2001,9880.0,Comedy|Family|Romance,115.0,,light,False,True,2001-08-03,en,10.92,5450,6.969,107674
+Barbarian,2022,913290.0,Horror|Mystery|Thriller,103.0,,other,True,True,2022-08-29,en,14.58,3779,6.9,
+Enola Holmes 2,2022,829280.0,Adventure|Mystery|Crime,131.0,,other,False,True,2022-11-03,en,7.19,3279,7.37,829314
+My Policeman,2022,744114.0,Drama|Romance,113.0,,serious,False,True,2022-10-20,en,2.92,803,7.5,
+Doctor Strange in the Multiverse of Madness,2022,453395.0,Fantasy|Action|Adventure,126.0,,other,False,True,2022-05-04,en,33.28,11300,7.212,618529
+Pearl,2022,949423.0,Horror,102.0,,other,True,True,2022-09-16,en,11.02,2891,7.217,950289
+Ticket to Paradise,2022,800939.0,Drama|Comedy|Romance,104.0,,light,False,True,2022-09-08,en,6.34,1485,6.39,
+Terrifier 2,2022,663712.0,Horror,138.0,,other,True,True,2022-10-06,en,9.88,2678,6.642,727761
+"Confess, Fletch",2022,724665.0,Comedy|Mystery|Crime,99.0,,light,False,True,2022-09-16,en,4.22,451,6.188,
+Villains,2019,510388.0,Comedy|Horror|Thriller,89.0,,other,True,True,2019-09-20,en,2.24,521,6.23,
+Marriage Story,2019,492188.0,Drama,137.0,,serious,False,True,2019-09-28,en,9.91,7696,7.734,
+Speak No Evil,2022,833339.0,Horror|Thriller|Drama,98.0,,serious,True,True,2022-03-17,da,4.3,1239,6.619,
+See How They Run,2022,766475.0,Mystery|Comedy|Crime,99.0,,light,False,True,2022-09-09,en,4.95,1410,6.343,
+The Nightmare Before Christmas,1993,9479.0,Fantasy|Animation|Family,76.0,,light,False,True,1993-10-09,en,22.76,11035,7.859,
+Camp Rock,2008,13655.0,Music|Family|TV Movie,94.0,,light,False,True,2008-06-20,en,3.88,2237,6.385,148055
+Camp Rock 2: The Final Jam,2010,44244.0,Comedy|Music|TV Movie,104.0,,light,False,True,2010-09-17,en,3.28,1625,6.329,148055
+Hannah Montana: The Movie,2009,18126.0,Comedy|Drama|Family|Music|Romance,102.0,,light,False,True,2009-04-10,en,5.02,2157,6.6,
+Celeste & Jesse Forever,2012,84184.0,Comedy|Drama|Romance,92.0,,light,False,True,2012-08-03,en,2.51,524,6.395,
+Bridget Jones's Diary,2001,634.0,Comedy|Romance|Drama,97.0,,light,False,True,2001-04-13,en,9.58,5752,6.733,8936
+Don't Breathe,2016,300669.0,Horror|Thriller,89.0,,other,True,True,2016-06-08,en,8.88,8303,7.019,748919
+Fantasy Island,2020,539537.0,Adventure|Fantasy|Horror|Mystery,109.0,,other,True,True,2020-02-12,en,6.46,2732,5.736,
+Violent Night,2022,899112.0,Action|Comedy,112.0,,light,False,True,2022-11-30,en,26.17,2774,7.182,1078456
+Bridget Jones: The Edge of Reason,2004,9801.0,Comedy|Romance,108.0,,light,False,True,2004-11-10,en,9.67,3144,6.224,8936
+Bridget Jones's Baby,2016,95610.0,Drama|Comedy|Romance,123.0,,light,False,True,2016-09-14,en,5.44,3182,6.398,8936
+Glass Onion,2022,661374.0,Comedy|Crime|Mystery,140.0,,light,False,True,2022-11-23,en,13.61,7507,7.0,722971
+Se7en,1995,807.0,Crime|Mystery|Thriller,127.0,,other,False,True,1995-09-22,en,32.79,24428,8.383,
+Murder Mystery,2019,514999.0,Comedy|Mystery|Crime|Romance,98.0,,light,False,True,2019-05-25,en,7.08,5041,6.245,929336
+Deadstream,2022,886083.0,Horror|Comedy|Fantasy,88.0,,other,True,True,2022-10-20,en,2.2,444,6.279,
+Scream 4,2011,41446.0,Horror|Mystery,111.0,,other,True,True,2011-04-13,en,10.38,4419,6.478,2602
+Scream,2022,646385.0,Horror|Mystery,114.0,,other,True,True,2022-01-12,en,15.16,4149,6.671,2602
+Scream 3,2000,4234.0,Horror|Mystery,116.0,,other,True,True,2000-02-04,en,10.17,4300,6.002,2602
+The Menu,2022,593643.0,Comedy|Horror,107.0,,other,True,True,2022-11-17,en,13.85,6996,7.175,
+Everything Everywhere All at Once,2022,545611.0,Action|Adventure|Science Fiction,140.0,,other,False,True,2022-03-24,en,27.31,8812,7.711,
+The Batman,2022,414906.0,Crime|Mystery|Thriller,177.0,,other,False,True,2022-03-01,en,37.66,13071,7.676,948485
+The Fallout,2021,795514.0,Drama,96.0,,serious,False,True,2021-03-17,en,5.91,1369,7.469,
+M3GAN,2022,536554.0,Science Fiction|Horror,102.0,,other,True,True,2022-12-28,en,10.61,5160,6.989,1071588
+10 Cloverfield Lane,2016,333371.0,Thriller|Science Fiction|Drama|Horror,104.0,,serious,True,True,2016-03-10,en,9.22,9156,7.01,
+Hell House LLC,2015,359246.0,Horror|Mystery,91.0,,other,True,True,2015-10-16,en,3.45,740,6.491,607112
+Carrie,1976,7340.0,Horror|Thriller,98.0,,other,True,True,1976-11-03,en,10.81,4661,7.344,257053
+Escape Room,2019,522681.0,Horror|Mystery|Thriller,99.0,,other,True,True,2019-01-03,en,7.99,5272,6.542,769423
+Knock at the Cabin,2023,631842.0,Thriller|Horror|Mystery,100.0,,other,True,True,2023-02-01,en,8.0,3311,6.235,
+Another Round,2020,580175.0,Drama,117.0,,serious,False,True,2020-09-24,da,7.68,4075,7.626,
+Marrowbone,2017,399366.0,Thriller|Horror|Mystery,111.0,,other,True,True,2017-10-27,es,5.14,1946,7.275,
+Infinity Pool,2023,667216.0,Horror|Science Fiction|Thriller,118.0,,other,True,True,2023-01-27,en,5.5,1180,6.022,
+Roald Dahl's Matilda the Musical,2022,668482.0,Family|Comedy|Fantasy,117.0,,light,False,True,2022-11-25,en,4.59,871,6.798,
+Barbie and the Diamond Castle,2008,13004.0,Animation|Family,78.0,,light,False,True,2008-09-03,en,4.94,908,7.46,
+"Barbie: Big City, Big Dreams",2021,850818.0,Animation|Music|Family,62.0,,light,False,True,2021-08-20,en,2.17,196,6.88,
+We Have a Ghost,2023,852096.0,Horror|Comedy,127.0,,other,True,True,2023-02-24,en,3.94,745,6.411,
+A Cinderella Story,2004,11247.0,Comedy|Family|Romance,95.0,,light,False,True,2004-07-16,en,8.68,3489,6.596,437451
+Another Cinderella Story,2008,15157.0,Music|Comedy|Romance|Family,92.0,,light,False,True,2008-09-16,en,6.55,2170,7.327,437451
+Murder Mystery 2,2023,638974.0,Comedy|Mystery|Crime|Action|Adventure,91.0,,light,False,True,2023-03-28,en,5.94,2114,6.333,929336
+Avatar: The Way of Water,2022,76600.0,Action|Adventure|Science Fiction,192.0,,other,False,True,2022-12-14,en,31.56,15026,7.574,87096
+Missing,2023,768362.0,Drama|Mystery|Thriller,111.0,,serious,False,True,2023-01-19,en,6.92,1408,7.367,
+Legally Blonde,2001,8835.0,Comedy,96.0,,light,False,True,2001-07-13,en,11.11,4855,6.8,86024
+"Legally Blonde 2: Red, White & Blonde",2003,10327.0,Comedy|Romance,95.0,,light,False,True,2003-07-02,en,6.18,1845,5.724,86024
+Bones and All,2022,791177.0,Horror|Romance|Drama,131.0,,serious,True,True,2022-11-18,en,6.18,1764,6.989,
+Never Been Kissed,1999,11355.0,Romance|Comedy|Drama,107.0,,light,False,True,1999-04-09,en,4.82,1654,6.155,
+Starstruck,2010,35558.0,Romance|Comedy|TV Movie|Music,80.0,,light,False,True,2010-02-14,en,3.81,1259,7.0,
+Mamma Mia! Here We Go Again,2018,458423.0,Comedy|Romance,114.0,,light,False,True,2018-07-18,en,8.15,3690,7.061,458558
+The Innocents,2021,660942.0,Horror|Drama|Fantasy,117.0,,serious,True,True,2021-09-03,no,2.84,822,6.912,
+The Twilight Saga: Breaking Dawn – Part 1,2011,50619.0,Adventure|Fantasy|Romance,117.0,,light,False,True,2011-11-16,en,12.53,9550,6.173,33514
+The Twilight Saga: Breaking Dawn – Part 2,2012,50620.0,Fantasy|Drama|Romance,115.0,,serious,False,True,2012-11-13,en,12.92,9628,6.446,33514
+Moana,2016,277834.0,Adventure|Comedy|Family|Animation,107.0,,light,False,True,2016-10-13,en,4.33,14268,7.6,1241984
+What's Love Got to Do with It?,2022,800301.0,Romance|Comedy,109.0,,light,False,True,2023-01-26,en,6.6,256,6.094,
+Johnny Mnemonic,1995,9886.0,Science Fiction|Action|Adventure,97.0,,other,False,True,1995-05-26,en,5.63,1651,5.789,
+The Twilight Saga: Eclipse,2010,24021.0,Adventure|Fantasy|Drama|Romance,124.0,,serious,False,True,2010-06-23,en,12.27,9536,6.178,33514
+Confessions of a Shopaholic,2009,20048.0,Comedy|Romance,104.0,,light,False,True,2009-02-05,en,6.68,2846,6.494,
+Insidious: Chapter 2,2013,91586.0,Horror|Thriller,106.0,,other,True,True,2013-09-12,en,9.13,4902,6.709,228446
+Evil Dead Rise,2023,713704.0,Horror|Thriller,96.0,,other,True,True,2023-04-12,en,11.07,4161,6.945,1826734
+The Descent,2005,9392.0,Adventure|Horror,100.0,,other,True,True,2005-07-08,en,10.21,4721,6.992,87258
+The Hunt,2020,514847.0,Action|Thriller|Horror,90.0,,other,True,True,2020-03-11,en,14.79,3946,6.66,
+The Rental,2020,587496.0,Horror|Thriller,88.0,,other,True,True,2020-07-23,en,3.21,1043,5.543,
+The Pope's Exorcist,2023,758323.0,Horror|Thriller,103.0,,other,True,True,2023-04-05,en,9.81,3377,6.885,1390700
+In the Family,2017,477313.0,Comedy,124.0,,light,False,True,2017-12-01,tr,4.71,187,6.765,1301249
+Lights Out,2016,345911.0,Horror|Mystery,81.0,,other,True,True,2016-07-21,en,6.41,4346,6.388,
+Evil Dead,2013,109428.0,Horror,91.0,,other,True,True,2013-04-05,en,9.21,5506,6.676,1826734
+"Love, Rosie",2014,200727.0,Romance|Drama|Comedy,102.0,,light,False,True,2014-10-16,en,5.79,6641,7.803,
+How to Be Single,2016,259694.0,Comedy|Romance,110.0,,light,False,True,2016-02-08,en,7.93,3439,6.26,
+The Intern,2015,257211.0,Comedy,121.0,,light,False,True,2015-09-23,en,12.1,7660,7.228,
+The Pale Blue Eye,2022,800815.0,Thriller|Crime|Horror|Mystery,128.0,,other,True,True,2022-12-22,en,5.06,2367,6.766,
+The Wonder,2022,823766.0,Drama|Mystery,108.0,,serious,False,True,2022-11-02,en,3.91,1051,6.567,
+A Little Bit of Heaven,2011,45156.0,Comedy|Drama|Romance,106.0,,light,False,True,2011-02-03,en,1.88,614,6.355,
+Your Place or Mine,2023,703451.0,Romance|Comedy,109.0,,light,False,True,2023-02-10,en,4.13,911,6.241,
+When in Rome,2010,13477.0,Comedy|Fantasy|Romance,91.0,,light,False,True,2010-01-29,en,3.38,1318,5.9,
+Love in the Villa,2022,934756.0,Romance|Comedy,114.0,,light,False,True,2022-09-01,en,2.59,417,6.006,
+Love & Gelato,2022,968438.0,Romance|Comedy|Drama,112.0,,light,False,True,2022-06-22,en,1.84,249,5.396,
+Faraway,2023,1081291.0,Romance|Comedy,109.0,,light,False,True,2023-03-08,de,1.86,141,6.486,
+Scream VI,2023,934433.0,Horror|Thriller|Crime,123.0,,other,True,True,2023-03-08,en,17.08,3458,6.9,2602
+Jurassic World: Fallen Kingdom,2018,351286.0,Adventure|Science Fiction|Thriller,129.0,,other,False,True,2018-06-06,en,15.68,13241,6.516,328
+The Lovely Bones,2009,7980.0,Fantasy|Drama,136.0,,serious,False,True,2009-12-26,en,8.64,5174,7.1,
+Jurassic World Dominion,2022,507086.0,Adventure|Science Fiction|Thriller,147.0,,other,False,True,2022-06-01,en,16.14,7471,6.6,328
+Influencer,2022,1020910.0,Horror|Thriller,92.0,,other,True,True,2023-05-18,en,1.66,420,6.248,1493634
+Why Him?,2016,356305.0,Comedy,111.0,,light,False,True,2016-12-22,en,6.46,4555,6.387,
+Wish Dragon,2021,550205.0,Animation|Family|Comedy|Fantasy|Romance|Adventure,99.0,,light,False,True,2021-01-15,en,8.38,1606,7.833,1618054
+Crazy Rich Asians,2018,455207.0,Comedy|Romance,121.0,,light,False,True,2018-08-15,en,9.81,4150,7.034,
+The Cabin in the Woods,2011,22970.0,Horror|Mystery,95.0,,other,True,True,2012-04-12,en,9.77,9033,6.672,
+Insidious: The Red Door,2023,614479.0,Horror|Thriller,107.0,,other,True,True,2023-07-05,en,7.8,2232,6.541,228446
+Jumanji: The Next Level,2019,512200.0,Adventure|Comedy|Fantasy,123.0,,light,False,True,2019-12-04,en,18.32,9793,6.862,495527
+Slumberland,2022,668461.0,Adventure|Comedy|Family|Fantasy,117.0,,light,False,True,2022-11-18,en,5.27,1011,7.245,
+Barbie,2023,346698.0,Comedy|Adventure|Fantasy,114.0,,light,False,True,2023-07-19,en,29.62,11975,6.901,
+Uptown Girls,2003,14926.0,Comedy|Drama,92.0,,light,False,True,2003-08-15,en,6.33,1269,7.1,
+The Blackening,2022,1008392.0,Horror|Comedy,97.0,,other,True,True,2023-06-15,en,2.85,463,5.843,1207969
+Stuck in Love,2012,111969.0,Drama|Comedy|Romance,97.0,,light,False,True,2013-06-14,en,4.35,2077,7.366,
+Gretel & Hansel,2020,542224.0,Horror|Fantasy,87.0,,other,True,True,2020-01-30,en,4.2,1659,6.03,
+Lady Chatterley's Lover,2022,814338.0,Drama|Romance,126.0,,serious,False,True,2022-11-22,en,6.22,564,6.69,
+One Direction: This Is Us,2013,164558.0,Documentary|Music,92.0,,light,False,True,2013-08-20,en,2.52,1086,8.2,
+Fifty Shades Freed,2018,337167.0,Drama|Romance,110.0,,serious,False,True,2018-01-17,en,15.02,8486,6.662,344830
+Sijjin 2,2015,388192.0,Horror,93.0,,other,True,True,2015-07-10,tr,1.44,76,5.408,529534
+Game Night,2018,445571.0,Mystery|Comedy|Crime,100.0,,light,False,True,2018-02-15,en,9.27,6674,6.851,
+Scream,1996,4232.0,Crime|Horror|Mystery,112.0,,other,True,True,1996-12-20,en,17.69,8487,7.439,2602
+Scream 2,1997,4233.0,Horror|Mystery,120.0,,other,True,True,1997-12-12,en,10.81,5049,6.509,2602
+Saw,2004,176.0,Horror|Mystery|Crime,103.0,,other,True,True,2004-10-01,en,15.96,10588,7.428,656
+Haunt,2019,517116.0,Horror|Thriller,93.0,,other,True,True,2019-09-13,en,4.86,1466,6.653,1455623
+Train to Busan,2016,396535.0,Action|Horror|Thriller|Adventure,118.0,,other,True,True,2016-07-20,ko,20.85,9020,7.747,619537
+The Little Mermaid,2023,447277.0,Adventure|Family|Fantasy|Romance,135.0,,light,False,True,2023-05-18,en,12.66,3485,6.247,
+Aladdin,2019,420817.0,Adventure|Fantasy|Romance|Family,127.0,,light,False,True,2019-05-22,en,14.07,10972,7.072,
+Beauty and the Beast,2017,321612.0,Family|Fantasy|Romance,129.0,,light,False,True,2017-03-16,en,19.07,16384,7.0,
+The Blair Witch Project,1999,2667.0,Horror|Mystery,81.0,,other,True,True,1999-07-14,en,8.43,5850,6.366,64750
+Triangle,2009,26466.0,Horror,99.0,,other,True,True,2009-10-16,en,8.6,3247,6.9,
+Meg 2: The Trench,2023,615656.0,Action|Science Fiction|Horror,116.0,,other,True,True,2023-08-02,en,11.6,4224,6.3,742536
+The Greatest Showman,2017,316029.0,Drama,105.0,,serious,False,True,2017-12-20,en,14.28,10397,7.846,
+Talk to Me,2022,1008042.0,Horror,95.0,,other,True,True,2023-07-26,en,11.87,4159,7.131,1162328
+The Nun,2018,439079.0,Horror,96.0,,other,True,True,2018-09-05,en,12.53,7441,5.91,968052
+The Nun II,2023,968051.0,Horror,110.0,,other,True,True,2023-09-06,en,9.99,2666,6.61,968052
+"Red, White & Royal Blue",2023,930094.0,Comedy|Romance,118.0,,light,False,True,2023-07-27,en,11.2,1688,7.929,1288117
+Choose Love,2023,956502.0,Romance|Comedy,130.0,,light,False,True,2023-08-30,en,1.3,145,4.852,
+Totally Killer,2023,974931.0,Horror|Comedy|Science Fiction,104.0,,other,True,True,2023-09-28,en,6.46,1269,6.763,
+The Exorcist: Believer,2023,807172.0,Horror,111.0,,other,True,True,2023-10-04,en,6.62,1373,5.779,12263
+A Haunting in Venice,2023,945729.0,Mystery|Thriller|Crime,104.0,,other,False,True,2023-09-13,en,8.89,3065,6.556,735384
+No Hard Feelings,2023,884605.0,Comedy|Romance,103.0,,light,False,True,2023-06-15,en,12.4,4232,6.65,
+Five Nights at Freddy's,2023,507089.0,Horror|Thriller,110.0,,other,True,True,2023-10-25,en,16.09,5330,7.234,1240438
+The Hunger Games,2012,70160.0,Science Fiction|Adventure|Action|Thriller,142.0,,other,False,True,2012-03-12,en,24.73,24292,7.228,131635
+The Hunger Games: Catching Fire,2013,101299.0,Adventure|Action|Science Fiction,146.0,,other,False,True,2013-11-15,en,34.7,19294,7.43,131635
+The Hunger Games: Mockingjay – Part 1,2014,131631.0,Science Fiction|Adventure|Thriller,123.0,,other,False,True,2014-11-19,en,37.12,17430,6.817,131635
+The Hunger Games: Mockingjay – Part 2,2015,131634.0,Action|Adventure|Science Fiction,137.0,,other,False,True,2015-11-18,en,25.43,13959,6.9,131635
+Saltburn,2023,930564.0,Drama|Comedy|Thriller,131.0,,other,False,True,2023-11-16,en,9.23,3275,6.913,
+Priscilla,2023,1020006.0,Drama,113.0,,serious,False,True,2023-10-27,en,6.41,1189,6.679,
+The Taking of Deborah Logan,2014,297608.0,Horror|Mystery|Thriller,90.0,,other,True,True,2014-10-21,en,4.67,1599,6.553,
+Sick of Myself,2022,788734.0,Comedy|Horror,97.0,,other,True,True,2022-09-09,no,2.29,466,7.143,
+Jonas Brothers Family Roast,2021,894155.0,Comedy|Music|Documentary,68.0,,light,False,True,2021-11-23,en,1.17,71,6.4,
+The Hunger Games: The Ballad of Songbirds & Snakes,2023,695721.0,Science Fiction|Action|Adventure,157.0,,other,False,True,2023-11-15,en,31.0,4016,6.941,1701563
+The Maze Runner,2014,198663.0,Action|Mystery|Science Fiction|Thriller,113.0,,other,False,True,2014-09-10,en,27.07,18751,7.186,295130
+Maze Runner: The Scorch Trials,2015,294254.0,Science Fiction|Action|Thriller|Adventure,131.0,,other,False,True,2015-09-09,en,11.62,11414,6.726,295130
+The Family Plan,2023,1029575.0,Action|Comedy|Adventure,118.0,,light,False,True,2023-12-14,en,11.44,2084,7.192,1363124
+The Hours,2002,590.0,Drama,114.0,,serious,False,True,2002-12-27,en,5.73,1954,7.2,
+Maze Runner: The Death Cure,2018,336843.0,Science Fiction|Action|Adventure|Thriller,143.0,,other,False,True,2018-01-10,en,11.64,8714,7.065,295130
+Pitch Perfect,2012,114150.0,Comedy|Music|Romance,112.0,,light,False,True,2012-09-28,en,12.0,7113,7.258,306031
+Pitch Perfect 2,2015,254470.0,Comedy|Music,115.0,,light,False,True,2015-05-07,en,12.74,5656,6.835,306031
+Pitch Perfect 3,2017,353616.0,Music|Comedy,93.0,,light,False,True,2017-12-20,en,6.81,3548,6.506,306031
+Family Switch,2023,798021.0,Comedy|Fantasy|Family,106.0,,light,False,True,2023-11-30,en,5.25,852,6.365,
+Shallow Hal,2001,9889.0,Comedy|Fantasy|Romance,114.0,,light,False,True,2001-11-01,en,7.09,3320,6.18,
+Thanksgiving,2023,1071215.0,Horror|Mystery,106.0,,other,True,True,2023-11-16,en,10.09,1737,6.456,
+Annabelle,2014,250546.0,Horror,99.0,,other,True,True,2014-10-01,en,7.24,6762,5.8,402074
+The Conjuring 2,2016,259693.0,Horror,134.0,,other,True,True,2016-06-08,en,13.6,9609,7.299,313086
+Journey to the Center of the Earth,2008,88751.0,Action|Science Fiction|Adventure|Comedy|Family,93.0,,light,False,True,2008-07-10,en,7.7,5396,6.1,605516
+Journey 2: The Mysterious Island,2012,72545.0,Adventure|Action|Science Fiction,94.0,,other,False,True,2012-01-19,en,8.82,4704,6.155,605516
+Hell House LLC Origins: The Carmichael Manor,2023,1035982.0,Horror|Mystery,98.0,,other,True,True,2023-10-24,en,2.8,273,6.54,607112
+Satan's Slaves,2017,467012.0,Horror|Mystery,106.0,,other,True,True,2017-09-28,id,3.51,340,6.666,991946
+Anyone But You,2023,1072790.0,Romance|Comedy,103.0,,light,False,True,2023-12-21,en,18.76,3359,6.727,
+Miller's Girl,2024,1026436.0,Thriller|Drama|Romance,93.0,,serious,False,True,2024-01-18,en,5.52,1012,6.243,
+Wonka,2023,787699.0,Comedy|Family|Fantasy,117.0,,light,False,True,2023-12-06,en,16.54,4696,7.03,1393821
+Mean Girls,2024,673593.0,Comedy,113.0,,light,False,True,2024-01-10,en,9.3,796,5.842,
+Bottoms,2023,814776.0,Comedy,91.0,,light,False,True,2023-08-25,en,5.37,993,6.761,
+Ricky Stanicky,2024,1022690.0,Comedy,114.0,,light,False,True,2024-03-07,en,6.06,893,6.494,
+Pain Hustlers,2023,862968.0,Drama,122.0,,serious,False,True,2023-10-20,en,2.87,863,6.639,
+Poor Things,2023,792307.0,Science Fiction|Romance|Comedy,141.0,,light,False,True,2023-12-07,en,19.05,6025,7.622,
+When Evil Lurks,2023,744857.0,Horror|Thriller,100.0,,other,True,True,2023-10-05,es,6.95,1660,7.2,1503061
+Coraline,2009,14836.0,Animation|Family|Fantasy|Horror,100.0,,other,True,True,2009-02-05,en,23.36,9879,7.953,
+Free Guy,2021,550988.0,Comedy|Adventure|Science Fiction,115.0,,light,False,True,2021-08-11,en,17.65,10479,7.417,
+The Tearsmith,2024,1127166.0,Romance|Drama,106.0,,serious,False,True,2024-04-03,it,4.28,1006,6.44,
+Players,2024,843617.0,Romance|Comedy,103.0,,light,False,True,2024-02-13,en,3.03,344,6.036,
+Immaculate,2024,1041613.0,Horror|Mystery|Thriller,89.0,,other,True,True,2024-03-20,en,7.56,1802,6.195,
+Lisa Frankenstein,2024,993784.0,Horror|Comedy|Romance,102.0,,other,True,True,2024-02-07,en,5.05,666,6.398,
+Delibal,2015,375784.0,Romance|Drama,117.0,,serious,False,True,2015-12-25,tr,2.09,137,7.186,
+Late Night with the Devil,2023,938614.0,Horror,93.0,,other,True,True,2024-03-19,en,7.89,2454,7.073,
+Rise of the Planet of the Apes,2011,61791.0,Thriller|Action|Drama|Science Fiction,105.0,,serious,False,True,2011-08-03,en,13.45,13335,7.356,173710
+The Conjuring: The Devil Made Me Do It,2021,423108.0,Horror|Mystery|Thriller,111.0,,other,True,True,2021-05-25,en,11.17,6848,7.3,313086
+The Prince of Egypt,1998,9837.0,Adventure|Animation|Drama|Family,99.0,,light,False,True,1998-12-16,en,11.82,4519,7.324,1734218
+Funny Games,2007,8461.0,Thriller|Horror,111.0,,other,True,True,2008-03-14,en,4.87,2414,6.542,
+The First Omen,2024,437342.0,Horror|Mystery,119.0,,other,True,True,2024-04-03,en,7.79,1465,6.788,10919
+I Saw the TV Glow,2024,858017.0,Drama|Horror,100.0,,serious,True,True,2024-05-03,en,8.86,897,6.185,
+Abigail,2024,1111873.0,Horror|Thriller|Comedy,109.0,,other,True,True,2024-04-16,en,9.43,2339,6.633,
+A Quiet Place: Day One,2024,762441.0,Horror|Science Fiction|Thriller,100.0,,other,True,True,2024-06-26,en,10.19,3743,6.615,
+Gonjiam: Haunted Asylum,2018,508642.0,Horror|Mystery,95.0,,other,True,True,2018-03-28,ko,8.03,1099,7.298,
+The Babysitter: Killer Queen,2020,623491.0,Comedy|Horror,101.0,,other,True,True,2020-09-10,en,6.02,1969,6.279,737382
+Inside Out 2,2024,1022789.0,Animation|Adventure|Comedy|Family,97.0,,light,False,True,2024-06-11,en,30.79,7255,7.533,1022790
+Twisters,2024,718821.0,Action|Thriller,123.0,,other,False,True,2024-07-10,en,10.58,3319,6.734,1062948
+Longlegs,2024,1226578.0,Crime|Horror|Mystery,101.0,,other,True,True,2024-07-10,en,12.4,3111,6.515,1679129
+Beetlejuice,1988,4011.0,Fantasy|Comedy,92.0,,light,False,True,1988-03-30,en,11.04,8916,7.367,945475
+Alvin and the Chipmunks: The Squeakquel,2009,23398.0,Comedy|Family|Animation|Fantasy|Music,89.0,,light,False,True,2009-12-21,en,9.48,3238,5.7,167613
+A Quiet Place,2018,447332.0,Horror|Drama|Science Fiction,91.0,,serious,True,True,2018-04-03,en,18.67,16069,7.392,521226
+The Watchers,2024,1086747.0,Fantasy|Horror|Mystery,102.0,,other,True,True,2024-06-06,en,8.1,1823,6.329,
+The Idea of You,2024,843527.0,Comedy|Romance|Drama,116.0,,light,False,True,2024-05-02,en,11.16,2101,7.221,
+The Twilight Saga: New Moon,2009,18239.0,Adventure|Fantasy|Drama|Romance,131.0,,serious,False,True,2009-11-18,en,14.56,10077,5.975,33514
+Beetlejuice Beetlejuice,2024,917496.0,Comedy|Fantasy|Horror,105.0,,other,True,True,2024-09-04,en,11.32,3505,6.904,945475
+MaXXXine,2024,1023922.0,Horror,103.0,,other,True,True,2024-07-04,en,7.9,1736,6.247,950289
+It's What's Inside,2024,1052280.0,Comedy|Mystery|Science Fiction,105.0,,light,False,True,2024-01-19,en,4.95,942,6.485,
+Speak No Evil,2024,1114513.0,Horror|Thriller,110.0,,other,True,True,2024-09-11,en,8.4,2472,7.075,
+Smile 2,2024,1100782.0,Horror|Mystery,127.0,,other,True,True,2024-10-16,en,13.49,2499,6.597,1100788
+Madame Web,2024,634492.0,Action|Fantasy,117.0,,other,False,True,2024-02-14,en,10.98,2802,5.23,
+It Ends with Us,2024,1079091.0,Drama|Romance,131.0,,serious,False,True,2024-08-07,en,7.85,2105,6.932,
+Plus One,2019,508101.0,Comedy|Romance,98.0,,light,False,True,2019-06-14,en,2.78,444,6.819,
+The Sadness,2021,776797.0,Horror|Thriller,100.0,,other,True,True,2021-01-22,zh,6.05,1301,6.848,
+Sky High,2005,11459.0,Adventure|Comedy|Family,100.0,,light,False,True,2005-07-29,en,5.54,2580,6.285,
+Body Brokers,2021,656940.0,Thriller|Crime,111.0,,other,False,True,2021-02-19,en,1.79,130,6.2,
+The Substance,2024,933260.0,Horror|Science Fiction,142.0,,other,True,True,2024-09-18,en,23.14,6930,7.131,
+The Fall Guy,2024,746036.0,Action|Comedy|Romance,127.0,,light,False,True,2024-04-24,en,15.6,4273,6.94,
+Time Cut,2024,827931.0,Horror|Science Fiction|Thriller,90.0,,other,True,True,2024-10-29,en,3.71,659,5.626,
+Corpse Bride,2005,3933.0,Romance|Fantasy|Animation,77.0,,light,False,True,2005-09-12,en,17.12,10746,7.6,
+Deadpool & Wolverine,2024,533535.0,Action|Comedy|Science Fiction,128.0,,light,False,True,2024-07-24,en,37.86,10012,7.581,448150
+Woman of the Hour,2023,835113.0,Crime|Drama|Thriller,95.0,,serious,False,True,2024-10-03,en,4.87,1164,6.398,
+Trap,2024,1032823.0,Thriller|Crime|Horror,105.0,,other,True,True,2024-07-31,en,9.73,3190,6.202,
+Hamilton,2020,556574.0,History|Drama,160.0,,serious,False,True,2025-09-05,en,6.94,190,7.853,
+Enchanted,2007,4523.0,Comedy|Family|Fantasy|Romance,107.0,,light,False,True,2007-11-20,en,9.89,5911,6.858,531799
+Challengers,2024,937287.0,Drama|Romance,132.0,,serious,False,True,2024-04-18,en,15.63,3019,6.912,
+The Other Zoey,2023,912916.0,Romance|Drama|Comedy,91.0,,light,False,True,2023-10-19,en,4.79,523,6.925,
+Sweethearts,2024,999890.0,Comedy,98.0,,light,False,True,2024-10-31,en,2.11,102,5.762,
+Aftersun,2022,965150.0,Drama,101.0,,serious,False,True,2022-10-21,en,10.88,2092,7.652,
+Ella Enchanted,2004,14442.0,Family|Fantasy|Comedy,96.0,,light,False,True,2004-04-09,en,5.55,2052,6.496,
+How to Date Billy Walsh,2024,1017633.0,Romance|Comedy,101.0,,light,False,True,2024-04-04,en,3.47,207,6.343,
+Charlie and the Chocolate Factory,2005,118.0,Adventure|Comedy|Family|Fantasy,115.0,,light,False,True,2005-07-13,en,21.04,16689,7.0,
+About Fate,2022,828613.0,Romance|Comedy,99.0,,light,False,True,2022-09-08,en,3.8,572,7.455,
+Heretic,2024,1138194.0,Thriller|Horror,111.0,,other,True,True,2024-10-31,en,11.08,3116,6.948,
+All of Us Strangers,2023,994108.0,Romance|Drama|Fantasy,105.0,,serious,False,True,2023-12-22,en,6.6,1150,7.385,
+"As Above, So Below",2014,256274.0,Horror|Thriller,93.0,,other,True,True,2014-08-14,en,5.94,4084,6.76,1632653
+Fair Play,2023,910571.0,Drama|Thriller|Romance,113.0,,serious,False,True,2023-09-28,en,5.12,689,6.346,
+Hellraiser,2022,338947.0,Horror|Thriller,121.0,,other,True,True,2022-09-28,en,5.36,1162,6.231,
+The Craft,1996,9100.0,Horror|Drama|Fantasy,101.0,,serious,True,True,1996-05-03,en,7.15,2201,6.779,758369
+V/H/S,2012,84348.0,Thriller|Horror,116.0,,other,True,True,2012-07-28,en,4.27,1822,6.098,207621
+Barb & Star Go to Vista Del Mar,2021,595813.0,Comedy,107.0,,light,False,True,2021-03-29,en,3.47,298,6.067,
+Bridesmaids,2011,55721.0,Comedy|Romance,125.0,,light,False,True,2011-05-13,en,9.53,4869,6.509,
+Shiva Baby,2020,664300.0,Comedy|Drama,78.0,,light,False,True,2021-03-26,en,2.81,864,7.09,
+Extended Stay,2020,1127055.0,Drama,12.0,,serious,False,False,2020-02-15,en,0.67,2,6.5,
+VIRGO,2021,1280655.0,Adventure|Music,6.0,,light,False,False,2021-04-14,en,1.77,7,6.7,
+Requiem,2021,,,,"ambiguous, unmatched",,False,False,,,0.0,0,0.0,
+Anatomy of a Fall,2023,915935.0,Thriller|Mystery|Crime,151.0,,other,False,True,2023-08-23,fr,16.84,3656,7.51,
+Baskin,2015,334394.0,Horror|Thriller,97.0,,other,True,True,2015-12-31,tr,1.7,388,5.903,
+Humanist Vampire Seeking Consenting Suicidal Person,2023,988402.0,Comedy|Fantasy|Horror,91.0,,other,True,True,2023-10-13,fr,3.88,468,7.483,
+Mustang,2015,336804.0,Drama,97.0,,serious,False,True,2015-06-17,fr,3.43,1521,7.7,
+Nightbitch,2024,728949.0,Comedy|Horror,98.0,,other,True,True,2024-12-06,en,4.52,437,5.641,
+My Best Friend's Wedding,1997,8874.0,Comedy|Romance,105.0,,light,False,True,1997-06-19,en,5.34,3020,6.566,
+Strange Darling,2023,1029281.0,Crime|Thriller|Horror,97.0,,other,True,True,2024-08-22,en,6.46,1144,6.889,
+Wicked,2024,402431.0,Drama|Romance|Fantasy,162.0,,serious,False,True,2024-11-20,en,22.97,3398,6.903,968080
+Dune,2021,438631.0,Science Fiction|Adventure,155.0,,other,False,True,2021-09-15,en,76.95,16225,7.788,726871
+Anora,2024,1064213.0,Drama|Comedy|Romance,139.0,,light,False,True,2024-10-14,en,22.3,3762,7.079,
+Pirates of the Caribbean: The Curse of the Black Pearl,2003,22.0,Adventure|Fantasy|Action,143.0,,other,False,True,2003-07-09,en,26.59,23251,7.8,295
+Pirates of the Caribbean: Dead Man's Chest,2006,58.0,Adventure|Fantasy|Action,151.0,,other,False,True,2006-07-06,en,19.87,17977,7.4,295
+Pirates of the Caribbean: At World's End,2007,285.0,Adventure|Fantasy|Action,169.0,,other,False,True,2007-05-19,en,16.38,16164,7.28,295
+Chasing the Wind,2025,1318917.0,Romance,96.0,,light,False,True,2025-01-09,tr,3.02,60,6.492,
+Aquamarine,2006,14191.0,Fantasy|Romance|Family|Comedy,103.0,,light,False,True,2006-03-03,en,4.1,1636,6.5,
+Companion,2025,1084199.0,Horror|Science Fiction|Thriller,97.0,,other,True,True,2025-01-22,en,15.61,2873,6.987,
+The Queen's Gambit,2020,,,,"TV series, excluded",,False,False,,,0.0,0,0.0,
+Death of a Unicorn,2025,1153714.0,Horror|Fantasy|Comedy,107.0,,other,True,True,2025-03-17,en,8.85,1015,6.3,
+Sinners,2025,1233413.0,Horror|Action|Thriller,138.0,,other,True,True,2025-04-16,en,27.7,5733,7.5,
+The Phoenician Scheme,2025,1137350.0,Comedy|Adventure|Thriller,102.0,,other,False,True,2025-05-23,en,9.55,1150,6.534,
+Until Dawn,2025,1232546.0,Horror|Mystery,103.0,,other,True,True,2025-04-23,en,10.94,1706,6.235,
+Final Destination Bloodlines,2025,574475.0,Horror|Mystery,110.0,,other,True,True,2025-05-14,en,17.12,3350,7.019,8864
+Weapons,2025,1078605.0,Horror|Mystery,128.0,,other,True,True,2025-08-04,en,21.62,4459,7.245,1531466
+Fear Street: Prom Queen,2025,1001414.0,Horror|Mystery,90.0,,other,True,True,2025-05-23,en,4.84,640,5.296,
+Son of a Rich,2024,1285660.0,Comedy|Romance|Action,111.0,,light,False,True,2024-12-20,tr,1.42,21,5.6,
+Tin & Tina,2023,943930.0,Horror|Thriller|Mystery,119.0,,other,True,True,2023-03-24,es,2.77,482,5.919,
+The Conjuring: Last Rites,2025,1038392.0,Horror,136.0,,other,True,True,2025-09-03,en,15.9,2303,6.948,313086
+Adolescence,2025,,,,"TV series, excluded",,False,False,,,0.0,0,0.0,
+The Invitation,2022,830788.0,Horror|Thriller,105.0,,other,True,True,2022-08-24,en,5.24,1036,5.974,
+Swiped,2025,1265344.0,History|Drama,111.0,,serious,False,True,2025-09-09,en,3.07,202,6.629,
+Caddo Lake,2024,863873.0,Mystery|Science Fiction|Thriller,103.0,,other,False,True,2024-11-28,en,4.54,647,7.22,
+Materialists,2025,1136867.0,Romance|Drama,116.0,,serious,False,True,2025-06-12,en,10.13,1560,6.233,
+M3GAN 2.0,2025,1071585.0,Action|Science Fiction|Thriller,120.0,,other,False,True,2025-06-25,en,7.14,1598,7.089,1071588
+Together,2025,1242011.0,Horror|Romance,102.0,,other,True,True,2025-07-14,en,8.29,1498,6.889,
+Bring Her Back,2025,1151031.0,Horror,104.0,,other,True,True,2025-05-19,en,12.49,2141,7.31,
+Nosferatu,2024,426063.0,Horror|Fantasy,133.0,,other,True,True,2024-12-25,en,17.1,4256,6.7,
+Opus,2025,1202479.0,Horror|Mystery|Thriller,104.0,,other,True,True,2025-03-13,en,4.31,272,5.607,
+Novocaine,2025,1195506.0,Action|Comedy|Thriller,110.0,,other,False,True,2025-03-03,en,8.36,1922,6.742,
+Y2K,2024,1094274.0,Science Fiction|Horror|Comedy,91.0,,other,True,True,2024-12-06,en,4.02,344,5.1,
+All My Friends Hate Me,2021,821489.0,Comedy|Horror|Thriller|Mystery,94.0,,other,True,True,2022-03-11,en,1.82,167,5.9,
+My Old Ass,2024,947891.0,Drama|Comedy,89.0,,light,False,True,2024-09-13,en,4.07,559,6.791,
+Blockers,2018,437557.0,Comedy,102.0,,light,False,True,2018-03-14,en,4.74,2209,6.292,
+Am I OK?,2022,641934.0,Comedy|Romance|Drama,86.0,,light,False,True,2024-06-06,en,3.24,388,6.3,
+The Internship,2013,116741.0,Comedy,119.0,,light,False,True,2013-06-07,en,0.32,4671,6.237,
+Two Worlds One Wish,2025,1522377.0,Romance|Drama,118.0,,serious,False,True,2025-11-24,tr,2.89,55,7.309,
+Bugonia,2025,701387.0,Science Fiction|Thriller|Comedy,119.0,,other,False,True,2025-10-23,en,14.77,2717,7.297,
+Wake Up Dead Man,2025,812583.0,Thriller|Mystery|Comedy,145.0,,other,False,True,2025-11-26,en,18.04,3202,7.2,722971
+Now You See Me: Now You Don't,2025,425274.0,Crime|Thriller,112.0,,other,False,True,2025-11-12,en,17.57,2022,6.426,382685
+Barbie in the 12 Dancing Princesses,2006,13002.0,Animation|Family,83.0,,light,False,True,2006-09-19,en,4.96,1282,7.619,
+Oddity,2024,1216191.0,Horror|Mystery,98.0,,other,True,True,2024-07-19,en,5.06,998,6.722,
+Caught Stealing,2025,1245993.0,Crime|Thriller|Comedy,107.0,,other,False,True,2025-08-26,en,7.98,1252,6.8,
+Everybody Wants Some!!,2016,295699.0,Comedy,117.0,,light,False,True,2016-03-30,en,2.64,1276,6.387,
+People We Meet on Vacation,2026,1034716.0,Comedy|Romance,116.0,,light,False,True,2026-01-06,en,7.62,791,6.934,
+Presence,2024,1140535.0,Horror|Drama,84.0,,serious,True,True,2025-01-17,en,5.76,869,6.078,
+Other Side of the Box,2018,595801.0,Horror|Thriller,15.0,,other,True,False,2018-10-31,en,1.52,122,6.615,
+Sinister 2,2015,283445.0,Horror,97.0,,other,True,True,2015-08-19,en,5.01,2426,5.9,357173
+28 Days Later,2002,170.0,Horror|Thriller|Science Fiction,113.0,,other,True,True,2002-10-31,en,15.62,9188,7.24,1565
+The Housemaid,2025,1368166.0,Mystery|Thriller,131.0,,other,False,True,2025-12-18,en,27.59,3463,7.221,1611146
+If I Had Legs I'd Kick You,2025,1160360.0,Drama,113.0,,serious,False,True,2025-10-10,en,6.46,488,6.335,
+Scream 7,2026,1159559.0,Horror|Mystery|Crime,114.0,,other,True,True,2026-02-25,en,17.23,1481,6.198,2602
+Knives Out,2019,546554.0,Comedy|Crime|Mystery,131.0,,light,False,True,2019-11-27,en,22.1,14962,7.844,722971
+Whistle,2025,1193501.0,Horror|Mystery,100.0,,other,True,True,2026-01-20,en,7.41,764,6.274,
+The Boogeyman,2023,532408.0,Horror,99.0,,other,True,True,2023-05-31,en,6.39,1238,6.366,
+undertone,2025,1480387.0,Horror|Mystery,94.0,,other,True,True,2026-03-12,en,6.67,777,5.996,
+Send Help,2026,1198994.0,Horror|Thriller|Comedy,113.0,,other,True,True,2026-01-22,en,12.99,2595,6.986,
+Ready or Not 2: Here I Come,2026,1266127.0,Horror|Comedy,108.0,,other,True,True,2026-03-19,en,15.89,1881,7.457,1267164
+Obsession,2025,1339713.0,Horror|Thriller,109.0,,other,True,True,2026-05-13,en,60.07,6985,8.142,
+Backrooms,2026,1083381.0,Horror|Mystery|Science Fiction,111.0,,other,True,True,2026-05-27,en,34.42,4321,6.975,1876936
+Hokum,2026,1430077.0,Horror|Thriller,108.0,,other,True,True,2026-04-29,en,11.93,1143,6.799,
+The Odyssey,2026,1368337.0,Adventure|Action|Fantasy,173.0,,other,False,True,2026-07-15,en,225.67,6024,8.046,
+Voicemails for Isabelle,2026,614945.0,Romance|Comedy|Drama,119.0,,light,False,True,2026-06-20,en,7.99,1086,8.255,
+Spider-Man: Homecoming,2017,315635.0,Action|Adventure|Science Fiction,133.0,,other,False,True,2017-07-05,en,30.49,24409,7.332,531241
+Spider-Man: Far From Home,2019,429617.0,Action|Adventure|Science Fiction,129.0,,other,False,True,2019-06-28,en,28.69,18071,7.384,531241
+Spider-Man: No Way Home,2021,634649.0,Action|Adventure|Science Fiction,148.0,,other,False,True,2021-12-15,en,44.15,23769,7.943,531241
+Lee Cronin's The Mummy,2026,1304313.0,Horror|Mystery,133.0,,other,True,True,2026-04-15,en,15.63,2920,7.781,
+Spider-Man: Brand New Day,2026,969681.0,Science Fiction|Action|Adventure,145.0,,other,False,True,2026-07-29,en,197.54,7546,8.424,531241
+Camp Rock 3,2026,1493400.0,Music|Comedy|Drama|TV Movie,93.0,,light,False,True,2026-08-13,en,5.0,148,6.426,148055
+Black Phone 2,2025,1197137.0,Horror|Thriller,114.0,,other,True,True,2025-10-15,en,8.84,1455,6.611,1197140
+Evil Dead Burn,2026,1212763.0,Horror,110.0,,other,True,True,2026-07-07,en,18.49,2028,7.5,1826734
+Forbidden Fruits,2026,1450527.0,Horror|Comedy,103.0,,other,True,True,2026-03-26,en,5.71,124,5.7,
+Insidious: Out of the Further,2026,1291595.0,Horror|Thriller,106.0,,other,True,True,2026-08-19,en,20.34,1160,7.62,228446
+Project Hail Mary,2026,687163.0,Science Fiction|Adventure|Comedy,157.0,,light,False,True,2026-03-15,en,71.21,9263,8.602,
+Heel,2025,1211932.0,Science Fiction|Drama,40.0,,serious,False,True,2024-09-20,en,1.01,0,0.0,
+Jurassic World Rebirth,2025,1234821.0,Science Fiction|Adventure|Action,134.0,,other,False,True,2025-06-23,en,20.75,4015,6.232,328
+Practical Magic,1998,6435.0,Romance|Fantasy|Comedy,104.0,,light,False,True,1998-10-16,en,14.35,2186,6.831,1354706
+Resident Evil,2026,1423191.0,Horror|Science Fiction|Adventure,94.0,,other,True,True,2026-09-16,en,70.9,2924,7.524,
+Twinless,2025,1245347.0,Comedy|Drama,100.0,,light,False,True,2025-09-04,en,3.44,223,7.226,
+The Invite,2026,950028.0,Comedy|Drama|Romance,107.0,,light,False,True,2026-06-25,en,28.08,1108,7.188,
+The Love Hypothesis,2026,1032863.0,Romance|Comedy,112.0,,light,False,True,2026-09-23,en,14.06,795,7.814,
+The Roses,2025,1267905.0,Comedy|Drama|Romance,105.0,,light,False,True,2025-08-27,en,6.73,849,6.647,
+The Hunger Games: Sunrise on the Reaping,2026,1300968.0,Science Fiction|Action|Adventure,159.0,,other,False,True,2026-11-18,en,172.83,692,7.627,1701563

@@ -75,7 +75,7 @@ footer{padding-top:28px;padding-bottom:56px;margin-top:48px;border-top:1px solid
 
 <section>
   <h2>The comfort shelf</h2>
-  <p>While my discoveries drift away, these are the films I have rewatched at least four times. Each dot is one viewing. Most rows start with a rewatch because I had already seen the film before I logged it.</p>
+  <p>While my discoveries drift away, these are the films I have rewatched at least three times. Each dot is a viewing. A number means several viewings close together.</p>
   <div id="c-comfort" class="chart" role="img" aria-label="Timeline of viewings for the most rewatched films"></div>
 </section>
 
@@ -187,15 +187,29 @@ function drawRidge(){
     yaxis:ax({type:'category', categoryarray:ys.map(String).reverse(), showgrid:false, tickfont:{color:C.ink,size:14}})}), cfg);
 }
 
-function drawComfort(){
-  const short = s => phone() && s.length > 17 ? s.slice(0,16)+'…' : s, lab = c => short(c.name), tr = [];
-  for (const c of D.comfort) tr.push((es => ({mode:'lines', x:[es[0].date,es[es.length-1].date], y:[lab(c),lab(c)], line:{color:'#4a4a4a',width:2}, hoverinfo:'skip', showlegend:false}))(D.entries.filter(e=>e.name===c.name&&e.year===c.year)));
-  for (const k of ['first','rewatch']){
-    const es = D.comfort.flatMap(c => D.entries.filter(e=>e.type===k&&e.name===c.name&&e.year===c.year));
-    tr.push({type:'scatter', mode:'markers', name:LABEL[k], x:es.map(e=>e.date), y:es.map(e=>short(e.name)), marker:{size:phone()?10:13,color:C[k],symbol:k==='first'?'circle':'diamond',line:{color:C.bg,width:2}}, text:es.map(tip), hovertemplate:'%{text}<extra></extra>'});
+// Viewings too close to draw separately share one dot, placed at their average date.
+function groupViewings(es, minGap){
+  const out = [];
+  for (const e of es){
+    const g = out[out.length-1], t = Date.parse(e.date);
+    if (g && t - g.last < minGap){ g.es.push(e); g.last = t; } else out.push({es:[e], last:t});
   }
-  Plotly.react('c-comfort', tr, base({height:90+D.comfort.length*36, hovermode:'closest', showlegend:true, legend:{orientation:'h',x:0,y:1.04,yanchor:'bottom',font:{color:C.ink},itemclick:false,itemdoubleclick:false}, margin:{l:10,r:14,t:40,b:36},
-    xaxis:ax({type:'date', dtick:'M12', tickformat:phone()?"'%y":'%Y', gridcolor:C.grid}), yaxis:ax({type:'category', categoryarray:D.comfort.map(lab).reverse(), showgrid:false, tickfont:{color:C.ink}})}), cfg);
+  return out.map(g => ({es:g.es, x:new Date(g.es.reduce((a,e)=>a+Date.parse(e.date),0)/g.es.length).toISOString().slice(0,10)}));
+}
+function drawComfort(){
+  const el = document.getElementById('c-comfort'), size = phone() ? 9 : 11, big = phone() ? 15 : 18, row = 32;
+  const short = s => phone() && s.length > 17 ? s.slice(0,16)+'…' : s;
+  const rows = D.comfort.map(c => D.entries.filter(e=>e.name===c.name&&e.year===c.year));
+  const all = rows.flat().map(e=>Date.parse(e.date)), pad = 45*864e5, x0 = Math.min(...all)-pad, x1 = Math.max(...all)+pad;
+  const minGap = (size+big)/2 * (x1-x0) / Math.max(150, el.clientWidth - (phone()?150:270));
+  const tr = rows.map((es,i) => ({mode:'lines', x:[es[0].date,es[es.length-1].date], y:[i,i], line:{color:'#4a4a4a',width:2}, hoverinfo:'skip'}));
+  const pts = rows.flatMap((es,i) => groupViewings(es, minGap).map(g => ({...g, y:i})));
+  tr.push({type:'scatter', mode:'markers+text', x:pts.map(p=>p.x), y:pts.map(p=>p.y), marker:{size:pts.map(p=>p.es.length>1?big:size),color:C.ink,opacity:1,line:{color:C.bg,width:1}},
+    text:pts.map(p=>p.es.length>1?`<b>${p.es.length}</b>`:''), textposition:'middle center', textfont:{color:C.bg,size:phone()?10:12},
+    customdata:pts.map(({es})=>`<b>${es[0].name}</b> (${es[0].year})<br>` + (es.length>1 ? `Watched ${es.length} times close together:<br>` + es.map(e=>`${e.date}, ${stars(e.rating)}`).join('<br>') : `Watched on ${es[0].date}<br>My rating: ${stars(es[0].rating)}`)), hovertemplate:'%{customdata}<extra></extra>'});
+  Plotly.react(el, tr, base({height:46+rows.length*row, hovermode:'closest', margin:{l:10,r:14,t:10,b:36},
+    xaxis:ax({type:'date', range:[x0,x1].map(t=>new Date(t).toISOString().slice(0,10)), dtick:'M12', tick0:'2022-01-01', tickformat:phone()?"'%y":'%Y'}),
+    yaxis:ax({range:[rows.length-.5,-.5], tickvals:rows.map((_,i)=>i), ticktext:D.comfort.map(c=>short(c.name)), showgrid:false, tickfont:{color:C.ink}})}), cfg);
 }
 
 function forest(id, rows, label, sig, h){

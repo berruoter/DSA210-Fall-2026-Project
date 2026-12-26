@@ -29,10 +29,10 @@ yearly = (used.groupby(["watch_type", "watch_year"])["vote_count"]
           .agg(n="size", q25=lambda s: s.quantile(.25), median="median", q75=lambda s: s.quantile(.75))
           .reset_index())
 
-# Comfort films: at least four rewatches in the diary
+# Comfort films: at least three rewatches in the diary
 n_rewatch = used[used["watch_type"] == "rewatch"].groupby(["Name", "Year"]).size()
 comfort = [{"name": n, "year": int(y), "rewatches": int(c)}
-           for (n, y), c in n_rewatch[n_rewatch >= 4].sort_values(ascending=False, kind="stable").items()]
+           for (n, y), c in n_rewatch[n_rewatch >= 3].sort_values(ascending=False, kind="stable").items()]
 
 data = {
     "entries": records(entries),

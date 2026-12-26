@@ -27,7 +27,7 @@ section>p,.two p{color:var(--soft)}section>p b,.two p b{color:var(--ink)}
 .note{font-size:.88rem;color:#9c9c9c;margin-top:8px}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
 .tools button,.tools input{font:inherit;font-size:.95rem;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:42px}
-.tools button{cursor:pointer}.tools button:hover{border-color:#777}
+.tools span{color:var(--soft);font-size:.95rem}.tools button{cursor:pointer}.tools button:hover{border-color:#777}
 .tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .tools input{flex:1 1 220px;max-width:340px}.tools input::placeholder{color:#9c9c9c}
 #found{font-size:.92rem;color:var(--soft);min-height:1.6em;margin:10px 0 0}
@@ -75,7 +75,14 @@ footer{padding-top:28px;padding-bottom:56px;margin-top:48px;border-top:1px solid
 
 <section>
   <h2>The comfort shelf</h2>
-  <p>While my discoveries drift away, these are the films I have rewatched at least three times. Each dot is a viewing. A number means several viewings close together.</p>
+  <p>While my discoveries drift away, these are the films I keep going back to. Each dot is a viewing. A number means several viewings close together.</p>
+  <div class="tools" role="group" aria-label="Minimum number of rewatches">
+    <span>Rewatched at least</span>
+    <button type="button" data-min="3" aria-pressed="true">3 times</button>
+    <button type="button" data-min="4" aria-pressed="false">4 times</button>
+    <button type="button" data-min="5" aria-pressed="false">5 times</button>
+    <span id="n-comfort" aria-live="polite"></span>
+  </div>
   <div id="c-comfort" class="chart" role="img" aria-label="Timeline of viewings for the most rewatched films"></div>
 </section>
 
@@ -196,11 +203,14 @@ function groupViewings(es, minGap){
   }
   return out.map(g => ({es:g.es, x:new Date(g.es.reduce((a,e)=>a+Date.parse(e.date),0)/g.es.length).toISOString().slice(0,10)}));
 }
+let minRewatch = 3;
 function drawComfort(){
   const el = document.getElementById('c-comfort'), size = phone() ? 9 : 11, big = phone() ? 15 : 18, row = 32;
   const short = s => phone() && s.length > 17 ? s.slice(0,16)+'…' : s;
-  const rows = D.comfort.map(c => D.entries.filter(e=>e.name===c.name&&e.year===c.year));
-  const all = rows.flat().map(e=>Date.parse(e.date)), pad = 45*864e5, x0 = Math.min(...all)-pad, x1 = Math.max(...all)+pad;
+  const viewings = c => D.entries.filter(e=>e.name===c.name&&e.year===c.year);
+  const films = D.comfort.filter(c => c.rewatches >= minRewatch), rows = films.map(viewings);
+  document.getElementById('n-comfort').textContent = films.length + ' films';
+  const all = D.comfort.flatMap(viewings).map(e=>Date.parse(e.date)), pad = 45*864e5, x0 = Math.min(...all)-pad, x1 = Math.max(...all)+pad;
   const minGap = (size+big)/2 * (x1-x0) / Math.max(150, el.clientWidth - (phone()?150:270));
   const tr = rows.map((es,i) => ({mode:'lines', x:[es[0].date,es[es.length-1].date], y:[i,i], line:{color:'#4a4a4a',width:2}, hoverinfo:'skip'}));
   const pts = rows.flatMap((es,i) => groupViewings(es, minGap).map(g => ({...g, y:i})));
@@ -209,7 +219,7 @@ function drawComfort(){
     customdata:pts.map(({es})=>`<b>${es[0].name}</b> (${es[0].year})<br>` + (es.length>1 ? `Watched ${es.length} times close together:<br>` + es.map(e=>`${e.date}, ${stars(e.rating)}`).join('<br>') : `Watched on ${es[0].date}<br>My rating: ${stars(es[0].rating)}`)), hovertemplate:'%{customdata}<extra></extra>'});
   Plotly.react(el, tr, base({height:46+rows.length*row, hovermode:'closest', margin:{l:10,r:14,t:10,b:36},
     xaxis:ax({type:'date', range:[x0,x1].map(t=>new Date(t).toISOString().slice(0,10)), dtick:'M12', tick0:'2022-01-01', tickformat:phone()?"'%y":'%Y'}),
-    yaxis:ax({range:[rows.length-.5,-.5], tickvals:rows.map((_,i)=>i), ticktext:D.comfort.map(c=>short(c.name)), showgrid:false, tickfont:{color:C.ink}})}), cfg);
+    yaxis:ax({range:[rows.length-.5,-.5], tickvals:rows.map((_,i)=>i), ticktext:films.map(c=>short(c.name)), showgrid:false, tickfont:{color:C.ink}})}), cfg);
 }
 
 function forest(id, rows, label, sig, h){
@@ -254,6 +264,8 @@ table(); drawEverything();
 for (const n of [...new Set(D.entries.map(e=>e.name))].sort()) document.getElementById('titles').append(new Option(n));
 document.querySelectorAll('[data-show]').forEach(b => b.onclick = () => {
   show = b.dataset.show; document.querySelectorAll('[data-show]').forEach(x => x.setAttribute('aria-pressed', x===b)); drawAll(); });
+document.querySelectorAll('[data-min]').forEach(b => b.onclick = () => {
+  minRewatch = +b.dataset.min; document.querySelectorAll('[data-min]').forEach(x => x.setAttribute('aria-pressed', x===b)); drawComfort(); });
 document.getElementById('q').oninput = e => { query = e.target.value.trim().toLowerCase(); drawAll(); };
 let was = phone(); addEventListener('resize', () => { if (phone() !== was){ was = phone(); drawEverything(); } });
 </script>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Niche, Rewatch Popular</title>
+<meta name="description" content="Six years of my Letterboxd diary: my discoveries get less popular, my rewatches do not.">
+<style>
+:root{color-scheme:dark;--bg:#191919;--panel:#222;--line:#383838;--ink:#efefef;--soft:#b4b4b4;--first:#338ced;--re:#e76624;
+ --head:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;--body:"Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body)}
+main,footer{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:var(--head);font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.5rem,7vw,5rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:12px}
+p{max-width:66ch;margin:0 0 14px;text-wrap:pretty}
+a{color:#84b9f3}a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid #84b9f3;outline-offset:3px}
+.first{color:#84b9f3}.re{color:#f2925f}
+header{padding:64px 0 20px}
+header p{font-size:1.2rem;margin-top:20px;color:var(--soft)}header p b{color:var(--ink)}
+section{padding:60px 0 12px}
+section>p,.two p{color:var(--soft)}section>p b,.two p b{color:var(--ink)}
+.chart{width:100%;margin-top:12px}
+.note{font-size:.88rem;color:#9c9c9c;margin-top:8px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.tools button,.tools input{font:inherit;font-size:.95rem;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:42px}
+.tools button{cursor:pointer}.tools button:hover{border-color:#777}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools input{flex:1 1 220px;max-width:340px}.tools input::placeholder{color:#9c9c9c}
+#found{font-size:.92rem;color:var(--soft);min-height:1.6em;margin:10px 0 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}.two>*{min-width:0}
+.two h3{font:600 1.2rem/1.3 var(--head);margin:22px 0 6px}
+details{margin-top:12px}summary{cursor:pointer;color:var(--soft)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;margin-top:10px;font-variant-numeric:tabular-nums;font-size:.93rem}
+th,td{padding:6px 16px 6px 0;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}
+ul{padding-left:20px;color:var(--soft);max-width:68ch}li{margin-bottom:8px}li b{color:var(--ink)}
+footer{padding-top:28px;padding-bottom:56px;margin-top:48px;border-top:1px solid var(--line);font-size:.9rem;color:#9c9c9c}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:12px}main,footer{padding-left:16px;padding-right:16px}header{padding-top:40px}section{padding-top:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1><span class="first">Discover niche,</span><br><span class="re">rewatch popular</span></h1>
+  <p>I have kept a Letterboxd diary since 2020. Over the years, the films I watch <b>for the first time</b> have become less and less well known. The films I <b>go back to</b> have stayed popular.</p>
+</header>
+
+<div id="c-main" class="chart" role="img" aria-label="Line chart: median TMDB votes per year. First watches fall from 4,725 in 2020 to 1,264 in 2026. Rewatches stay between about 6,100 and 7,000."></div>
+<p class="note">Popularity = number of users who rated the film on TMDB (The Movie Database). Line: median film of the year. Band: middle 50 % of films. Years with fewer than 10 films are not drawn.</p>
+<details><summary>Show the numbers</summary><div class="scroll"><table id="t-main"></table></div></details>
+
+<section>
+  <h2>Every film in the diary</h2>
+  <p>Each dot is one viewing: 333 first watches and 219 rewatches. First watches lose about <b>24 % of their votes per year</b> (ρ&nbsp;=&nbsp;−0.33, p&nbsp;&lt;&nbsp;0.001). Rewatches show no significant trend (ρ = +0.05, p = 0.43), and the two trends differ (p &lt; 0.001).</p>
+  <div class="tools">
+    <button type="button" data-show="all" aria-pressed="true">All films</button>
+    <button type="button" data-show="first" aria-pressed="false">First watches</button>
+    <button type="button" data-show="rewatch" aria-pressed="false">Rewatches</button>
+    <input id="q" type="search" list="titles" placeholder="Find a film, e.g. Mamma Mia!" aria-label="Find a film">
+    <datalist id="titles"></datalist>
+  </div>
+  <p id="found" aria-live="polite"></p>
+  <div id="c-all" class="chart" role="img" aria-label="Scatter plot of all diary entries by watch date and TMDB votes"></div>
+</section>
+
+<section>
+  <h2>The slide, year by year</h2>
+  <p>The whole distribution of first watches moves towards the niche end, not only the middle. Each dot is a film. 2020 and 2021 have only 17 and 15 films, so read them with care.</p>
+  <div id="c-ridge" class="chart" role="img" aria-label="Distribution of TMDB votes for first watches, one row per year, moving left over time"></div>
+</section>
+
+<section>
+  <h2>The comfort shelf</h2>
+  <p>While my discoveries drift away, these are the films I have rewatched at least four times. Each dot is one viewing. Most rows start with a rewatch because I had already seen the film before I logged it.</p>
+  <div id="c-comfort" class="chart" role="img" aria-label="Timeline of viewings for the most rewatched films"></div>
+</section>
+
+<section>
+  <h2>Is the drop real?</h2>
+  <p>There is a trap: new films have had less time to collect votes, and I watch more new releases than before. That alone could create a fake trend, so I tried to break the result.</p>
+  <div class="two">
+    <div>
+      <h3>Eight versions of the same test</h3>
+      <p>All estimates are negative and seven of eight are significant. Using only 2023–2026, the interval just reaches zero (p = 0.07).</p>
+      <div id="c-robust" class="chart" role="img" aria-label="Yearly change in votes with confidence intervals for eight test versions"></div>
+    </div>
+    <div>
+      <h3>What explains the drop?</h3>
+      <p>Newer films account for about 30 %. About 70 % is not explained by film age, horror or language. The intervals are wide.</p>
+      <div id="c-decomp" class="chart" role="img" aria-label="Share of the drop: 71 % not explained, 29 % newer films, minus 3 % horror, 3 % language"></div>
+    </div>
+  </div>
+  <p style="margin-top:28px">Did the drop slow down at some point? The best candidate date is August 2025, but the test finds <b>no significant evidence of a change in speed</b> (p = 0.15).</p>
+</section>
+
+<section>
+  <h2>It is not just one genre</h2>
+  <p>All ten genres with at least 30 first watches point down, and six are significant after Holm correction. Drama has the steepest estimate.</p>
+  <div id="c-genre" class="chart" role="img" aria-label="Yearly change in votes for ten genres with confidence intervals"></div>
+</section>
+
+<section>
+  <h2>Do I like the niche films more?</h2>
+  <p>No. I give popular first watches <b>3.85</b> stars on average and niche ones <b>2.84</b> (ρ&nbsp;=&nbsp;+0.39, p&nbsp;&lt;&nbsp;0.001).</p>
+  <div id="c-rating" class="chart" role="img" aria-label="Share of each star rating for niche, medium and popular first watches"></div>
+</section>
+
+<section>
+  <h2>What this does not show</h2>
+  <ul>
+    <li><b>Why it happens.</b> These are correlations. I may simply be running out of popular films I have not seen.</li>
+    <li><b>Popularity on the day.</b> Vote counts are from when I collected the TMDB data, not from the day I watched each film.</li>
+    <li><b>Anything about other people.</b> This is one person's diary.</li>
+    <li><b>A confirmed prediction.</b> I chose the question after looking at the data, so new data should test it again.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  DSA 210 term project. Code, notebooks and data: <a href="https://github.com/berruoter/DSA210-Fall-2026-Project">GitHub repository</a>.<br>
+  This product uses the TMDB API but is not endorsed or certified by TMDB.
+</footer>
+
+<script src="plotly.min.js"></script>
+<script src="data.js"></script>
+<script>
+const D = window.DATA, C = {first:'#338ced', rewatch:'#e76624', ink:'#efefef', soft:'#b4b4b4', grid:'#333', bg:'#191919', grey:'#8a8a8a'};
+const LABEL = {first:'First watches', rewatch:'Rewatches'};
+const phone = () => innerWidth < 700;
+const fmt = n => Math.round(n).toLocaleString('en-US');
+const cfg = {displayModeBar:false, responsive:true};
+const VT = {tickvals:[1,10,100,1000,10000], ticktext:['1','10','100','1,000','10,000']};
+const base = (o={}) => ({
+  paper_bgcolor:C.bg, plot_bgcolor:C.bg, dragmode:false, showlegend:false,
+  font:{family:'Segoe UI, system-ui, sans-serif', size:13, color:C.soft},
+  hoverlabel:{bgcolor:'#2b2b2b', bordercolor:'#666', font:{color:C.ink, size:14}, align:'left'},
+  margin:{l:60,r:20,t:16,b:44}, ...o});
+const ax = (o={}) => ({gridcolor:C.grid, zeroline:false, linecolor:C.grid, fixedrange:true, automargin:true, ...o});
+const rgba = (h,a) => `rgba(${[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join()},${a})`;
+const stars = r => r == null ? 'not rated' : r + ' / 5 stars';
+const tip = e => `<b>${e.name}</b> (${e.year})<br>${LABEL[e.type].slice(0,-2)}, ${e.date}<br>${fmt(e.votes)} TMDB votes<br>My rating: ${stars(e.rating)}<br>${e.genres}`;
+const firsts = D.entries.filter(e => e.type === 'first');
+
+function drawMain(){
+  const tr = [], notes = [];
+  for (const k of ['rewatch','first']){
+    const y = D.yearly.filter(r => r.watch_type === k && r.n >= 10), x = y.map(r => r.watch_year);
+    tr.push({x:[...x,...x.slice().reverse()], y:[...y.map(r=>r.q75),...y.map(r=>r.q25).reverse()], fill:'toself', fillcolor:rgba(C[k],.16), line:{width:0}, mode:'lines', hoverinfo:'skip'});
+    tr.push({x, y:y.map(r=>r.median), mode:'lines+markers', line:{color:C[k],width:3}, marker:{size:11,color:C[k],line:{color:C.bg,width:2}},
+      customdata:y.map(r=>[r.n,fmt(r.median)]), hovertemplate:`<b>${LABEL[k]}</b>: %{customdata[1]} votes (n=%{customdata[0]})<extra></extra>`});
+    const l = y[y.length-1];
+    notes.push({x:l.watch_year, y:Math.log10(l.median), xanchor:phone()?'right':'left', yanchor:phone()?(k==='first'?'top':'bottom'):'middle', xshift:phone()?8:14, yshift:phone()?(k==='first'?-12:10):0, showarrow:false, align:'left', text:`<b>${LABEL[k]}</b>${phone()?' ':'<br>'}${fmt(l.median)} votes`, font:{color:C.ink,size:15}});
+  }
+  Plotly.react('c-main', tr, base({height:phone()?380:470, hovermode:'x unified', annotations:notes, margin:{l:60,r:phone()?16:135,t:10,b:36},
+    xaxis:ax({dtick:1, showgrid:false, range:[2019.8,2026.25]}),
+    yaxis:ax({type:'log', range:[Math.log10(450),Math.log10(16000)], tickvals:[500,1000,2000,5000,10000], ticktext:['500','1,000','2,000','5,000','10,000'], title:{text:'TMDB votes (log scale)'}})}), cfg);
+}
+
+let show = 'all', query = '';
+function drawAll(){
+  const hit = e => query && e.name.toLowerCase().includes(query);
+  const tr = ['rewatch','first'].filter(k => show === 'all' || show === k).map(k => {
+    const es = D.entries.filter(e => e.type === k);
+    return {type:'scatter', mode:'markers', name:LABEL[k], x:es.map(e=>e.date), y:es.map(e=>e.votes+1), text:es.map(tip), hovertemplate:'%{text}<extra></extra>',
+      marker:{color:C[k], symbol:k==='first'?'circle':'diamond', size:es.map(e=>hit(e)?17:9), opacity:es.map(e=>query?(hit(e)?1:.12):.7), line:{color:es.map(e=>hit(e)?C.ink:C.bg), width:es.map(e=>hit(e)?2:1)}}};
+  });
+  Plotly.react('c-all', tr, base({height:phone()?430:540, hovermode:'closest', showlegend:true, legend:{orientation:'h',x:0,y:1.08,font:{color:C.ink},itemclick:false,itemdoubleclick:false}, margin:{l:60,r:10,t:36,b:36},
+    xaxis:ax({type:'date', range:['2020-07-15','2027-01-10'], dtick:phone()?'M24':'M12', tickformat:'%Y', showgrid:false}), yaxis:ax({type:'log', range:[-.15,4.75], ...VT, title:{text:'TMDB votes (log scale)'}})}), cfg);
+  const m = query ? D.entries.filter(e => hit(e) && (show==='all'||show===e.type)) : [], f = new Set(m.map(e=>e.name+e.year));
+  document.getElementById('found').textContent = !query ? '' : m.length ? `${m.length} diary ${m.length>1?'entries':'entry'} for ${f.size>1 ? f.size+' films' : m[0].name}, highlighted below.` : 'No match in these entries. Try another title or choose "All films".';
+}
+
+function drawRidge(){
+  const ys = [...new Set(firsts.map(e=>e.wy))].sort();
+  const tr = ys.map(y => {
+    const es = firsts.filter(e=>e.wy===y);
+    return {type:'violin', orientation:'h', side:'positive', x:es.map(e=>Math.log10(e.votes+1)), y0:String(y), name:String(y), width:1.7, points:'all', pointpos:-.12, jitter:.12, spanmode:'hard',
+      line:{color:C.first,width:1.5}, fillcolor:rgba(C.first,.35), marker:{color:C.first,size:5,opacity:.65}, meanline:{visible:false}, box:{visible:false}, text:es.map(tip), hoveron:'points', hovertemplate:'%{text}<extra></extra>'};
+  });
+  const med = ys.map(y => D.yearly.find(r=>r.watch_type==='first'&&r.watch_year===y));
+  tr.push({type:'scatter', mode:'markers+text', x:med.map(r=>Math.log10(r.median+1)), y:ys.map(String), marker:{symbol:'line-ns-open',size:17,color:C.ink,line:{width:3,color:C.ink}}, text:med.map(r=>fmt(r.median)), textposition:'top right', textfont:{color:C.ink,size:13}, hoverinfo:'skip'});
+  Plotly.react('c-ridge', tr, base({height:phone()?540:620, hovermode:'closest', violinmode:'overlay', margin:{l:52,r:10,t:40,b:48},
+    xaxis:ax({range:[1.2,4.75], tickvals:[2,3,4], ticktext:['100','1,000','10,000'], title:{text:'TMDB votes (log scale). White mark: median.'+(phone()?'<br>':' ')+firsts.filter(e=>e.votes<15).length+' films under 15 votes are off the chart.'}}),
+    yaxis:ax({type:'category', categoryarray:ys.map(String).reverse(), showgrid:false, tickfont:{color:C.ink,size:14}})}), cfg);
+}
+
+function drawComfort(){
+  const short = s => phone() && s.length > 17 ? s.slice(0,16)+'…' : s, lab = c => short(c.name), tr = [];
+  for (const c of D.comfort) tr.push((es => ({mode:'lines', x:[es[0].date,es[es.length-1].date], y:[lab(c),lab(c)], line:{color:'#4a4a4a',width:2}, hoverinfo:'skip', showlegend:false}))(D.entries.filter(e=>e.name===c.name&&e.year===c.year)));
+  for (const k of ['first','rewatch']){
+    const es = D.comfort.flatMap(c => D.entries.filter(e=>e.type===k&&e.name===c.name&&e.year===c.year));
+    tr.push({type:'scatter', mode:'markers', name:LABEL[k], x:es.map(e=>e.date), y:es.map(e=>short(e.name)), marker:{size:phone()?10:13,color:C[k],symbol:k==='first'?'circle':'diamond',line:{color:C.bg,width:2}}, text:es.map(tip), hovertemplate:'%{text}<extra></extra>'});
+  }
+  Plotly.react('c-comfort', tr, base({height:90+D.comfort.length*36, hovermode:'closest', showlegend:true, legend:{orientation:'h',x:0,y:1.04,yanchor:'bottom',font:{color:C.ink},itemclick:false,itemdoubleclick:false}, margin:{l:10,r:14,t:40,b:36},
+    xaxis:ax({type:'date', dtick:'M12', tickformat:phone()?"'%y":'%Y', gridcolor:C.grid}), yaxis:ax({type:'category', categoryarray:D.comfort.map(lab).reverse(), showgrid:false, tickfont:{color:C.ink}})}), cfg);
+}
+
+function forest(id, rows, label, sig, h){
+  const y = rows.map(label), col = rows.map(r => sig(r) ? C.first : C.grey);
+  const tr = rows.map((r,i) => ({mode:'lines', x:[r.ci_low,r.ci_high], y:[y[i],y[i]], line:{color:col[i],width:3}, hoverinfo:'skip'}));
+  tr.push({mode:'markers', x:rows.map(r=>r.pct_per_year), y, marker:{size:12,color:col,line:{color:C.bg,width:2}}, customdata:rows.map(r=>[r.n, r.ci_low.toFixed(0), r.ci_high.toFixed(0), sig(r)?'significant':'not significant']),
+    hovertemplate:'<b>%{y}</b> (n=%{customdata[0]})<br>%{x:.0f} % per year<br>95 % CI: %{customdata[1]} to %{customdata[2]} %<br>%{customdata[3]}<extra></extra>'});
+  Plotly.react(id, tr, base({height:h, hovermode:'closest', margin:{l:10,r:14,t:10,b:60},
+    shapes:[{type:'line',x0:0,x1:0,yref:'paper',y0:0,y1:1,line:{color:C.ink,width:1}}],
+    xaxis:ax({ticksuffix:' %', tickangle:0, nticks:phone()?4:6, range:[Math.min(...rows.map(r=>r.ci_low))-3, Math.max(0,...rows.map(r=>r.ci_high))+3], title:{text:'Change in votes per year, 95 % CI.<br>Grey = not significant', font:{size:12}}}), yaxis:ax({type:'category', categoryarray:y.slice().reverse(), showgrid:false, tickfont:{color:C.ink,size:12.5}})}), cfg);
+}
+
+function drawDecomp(){
+  const d = D.decomposition, y = d.map(r=>r.part==='Not explained by these'?'Not explained':r.part);
+  Plotly.react('c-decomp', [{type:'bar', orientation:'h', x:d.map(r=>r.share_pct), y, width:.5, marker:{color:d.map((r,i)=>i?'#666':C.first)}, customdata:d.map(r=>[r.ci_low.toFixed(0),r.ci_high.toFixed(0)]),
+    error_x:{type:'data',symmetric:false,array:d.map(r=>r.ci_high-r.share_pct),arrayminus:d.map(r=>r.share_pct-r.ci_low),color:C.ink,thickness:1.5,width:0}, hovertemplate:'<b>%{y}</b><br>%{x:.0f} % of the drop<br>95 % CI: %{customdata[0]} to %{customdata[1]} %<extra></extra>'}],
+    base({height:330, hovermode:'closest', margin:{l:10,r:14,t:10,b:60}, annotations:d.map((r,i)=>({x:Math.max(r.ci_high,0), y:y[i], text:r.share_pct.toFixed(0)+' %', showarrow:false, xanchor:'left', xshift:6, font:{color:C.ink}})),
+      xaxis:ax({ticksuffix:' %', range:[-14,122], tickvals:[0,25,50,75,100], title:{text:'Share of the total drop.<br>White line = 95 % CI', font:{size:12}}}), yaxis:ax({type:'category', categoryarray:y.slice().reverse(), showgrid:false, tickfont:{color:C.ink}})}), cfg);
+}
+
+function drawRating(){
+  const G = [['Popular (5,000+ votes)',e=>e.votes>=5000],['Medium (1,000–4,999)',e=>e.votes>=1000&&e.votes<5000],['Niche (< 1,000)',e=>e.votes<1000]];
+  const B = [['0.5–2 stars',r=>r<=2,'#0f4a96','#fff'],['2.5–3 stars',r=>r>2&&r<=3,'#2370cd','#fff'],['3.5–4 stars',r=>r>3&&r<=4,'#6aabf1','#191919'],['4.5–5 stars',r=>r>4,'#cce3fd','#191919']];
+  const S = G.map(([n,f]) => { const r = firsts.filter(e=>e.rating!=null&&f(e)).map(e=>e.rating); return {y:`${phone()?n.split(' (')[0]:n}<br>n=${r.length}, mean ${(r.reduce((a,b)=>a+b,0)/r.length).toFixed(2)}`, r}; });
+  Plotly.react('c-rating', B.map(([n,f,c,t]) => { const v = S.map(s=>100*s.r.filter(f).length/s.r.length); return {type:'bar', orientation:'h', name:n, x:v, y:S.map(s=>s.y), width:.62, marker:{color:c,line:{color:C.bg,width:2}}, text:v.map(p=>p>=7?p.toFixed(0)+'%':''), textposition:'inside', insidetextanchor:'middle', textangle:0, textfont:{color:t}, hovertemplate:`${n}: %{x:.0f} %<extra></extra>`}; }),
+    base({height:phone()?340:310, barmode:'stack', hovermode:'closest', showlegend:true, legend:{orientation:'h',traceorder:'normal',x:0,y:1.03,yanchor:'bottom',font:{color:C.ink},itemclick:false,itemdoubleclick:false}, margin:{l:10,r:10,t:phone()?70:44,b:10},
+      xaxis:ax({visible:false,range:[0,100]}), yaxis:ax({type:'category', categoryarray:S.map(s=>s.y).reverse(), tickfont:{color:C.ink}})}), cfg);
+}
+
+function table(){
+  const ys = [...new Set(D.yearly.map(r=>r.watch_year))].sort(), g = (k,y) => D.yearly.find(r=>r.watch_type===k&&r.watch_year===y);
+  const cell = r => r ? `<td>${fmt(r.median)}</td><td>${r.n}</td>` : '<td>–</td><td>0</td>';
+  document.getElementById('t-main').innerHTML = '<thead><tr><th>Year</th><th>First watches: median votes</th><th>n</th><th>Rewatches: median votes</th><th>n</th></tr></thead><tbody>' + ys.map(y=>`<tr><td>${y}</td>${cell(g('first',y))}${cell(g('rewatch',y))}</tr>`).join('') + '</tbody>';
+}
+
+function drawEverything(){
+  drawMain(); drawAll(); drawRidge(); drawComfort(); drawDecomp(); drawRating();
+  forest('c-robust', D.robustness, r=>({'Control: film age, horror, language':'Film age, horror, language','Without late-logged entries':'No late-logged entries','Films with at least 10 votes':'At least 10 votes'}[r.check]||r.check), r=>r.p_value<.05, 380);
+  forest('c-genre', D.genres, r=>r.genre, r=>r.p_holm<.05, 440);
+}
+table(); drawEverything();
+for (const n of [...new Set(D.entries.map(e=>e.name))].sort()) document.getElementById('titles').append(new Option(n));
+document.querySelectorAll('[data-show]').forEach(b => b.onclick = () => {
+  show = b.dataset.show; document.querySelectorAll('[data-show]').forEach(x => x.setAttribute('aria-pressed', x===b)); drawAll(); });
+document.getElementById('q').oninput = e => { query = e.target.value.trim().toLowerCase(); drawAll(); };
+let was = phone(); addEventListener('resize', () => { if (phone() !== was){ was = phone(); drawEverything(); } });
+</script>
+</body>
+</html>

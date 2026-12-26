@@ -4,13 +4,19 @@
 
 > **Research question:** *As the years go by, do I discover less and less popular films, while the films I rewatch stay popular?*
 
+## Presentation
+- 🌐 **[Interactive website](https://berruoter.github.io/DSA210-Fall-2026-Project/)**: hover over any film, search for a title, and follow the story chart by chart.
+- 📄 **[Slides (PDF)](presentation/slides.pdf)**: the whole project in nine slides, opens directly on GitHub.
+
+The summary below also works on its own.
+
 ![Median popularity of first watches and rewatches per year](figures/03_discoveries_vs_rewatches.png)
 
 ## Short answer
 - **Yes for discoveries.** The films I watch for the first time became less popular from 2020 to 2026 (Spearman ρ = −0.33, p < 0.001), about **24 % fewer TMDB votes per year**.
 - **Rewatches show no significant trend** (ρ = +0.05, p = 0.43). Their yearly median stays above 6,000 votes.
 - **The two trends really differ** (interaction p < 0.001).
-- **But the drop is not constant.** Most of it happened by 2024. Within 2023–2026 alone it is weaker and not significant (p = 0.07).
+- **It is more than an effect of newer films.** Watching newer films goes together with about 30 % of the drop. About 70 % is not explained by film age, horror or language.
 
 ## Motivation
 I have kept a Letterboxd diary since September 2020. I wanted to know whether my taste moves away from mainstream films over time, or whether that happens only when I explore something new.
@@ -53,6 +59,20 @@ New films have had less time to collect votes, and I now watch more new releases
 - After controlling for film age, horror and language, it shrinks from −24 % to −18 % per year. **So part of the drop comes from watching newer films, but not all of it.**
 - A permutation test that shuffles whole months gives p = 0.0001.
 
+- Within 2023–2026 alone the drop is smaller and not significant (p = 0.07), although the interval still includes the overall −24 %.
+
+## Going deeper: when, why and where?
+
+**When?** The yearly medians seem to flatten after 2024, so I tested whether the drop changed speed. There is **no significant evidence** for it (best break date August 2025, bootstrap p = 0.15).
+
+**Why?** I split the drop into the parts that go together with newer films, more horror and the language mix. Most of it remains unexplained by these, which is consistent with a change in taste but does not prove it.
+
+![What explains the drop](figures/09_decomposition.png)
+
+**Where?** All ten genres with at least 30 first watches point down. Six are significant after Holm correction, and drama has the steepest estimate (−40 % per year).
+
+![Trend in each genre](figures/10_genre_trends.png)
+
 ## Does going niche pay off?
 Not in my ratings. Among first watches, I give popular films 3.85 on average and niche films 2.84 (ρ = +0.39, p < 0.001).
 
@@ -70,16 +90,22 @@ Not in my ratings. Among first watches, I give popular films 3.85 on average and
 data/raw/                         Letterboxd export
 data/processed/films_tmdb.csv     TMDB metadata for the films in my diary
 data/processed/diary_enriched.csv Clean table created by notebook 01
+data/processed/ (other files)    Result tables created by notebooks 03 and 04
 notebooks/01_data_preparation.ipynb
 notebooks/02_exploratory_analysis.ipynb
 notebooks/03_hypothesis_tests.ipynb
+notebooks/04_deeper_analysis.ipynb
 figures/                          Figures created by the notebooks
+scripts/build_site_data.py        Turns the results into the website data
+docs/                             Interactive website (GitHub Pages)
+presentation/slides.pdf           Slides (slides.html is their source)
 ```
 
 ## How to run
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/       # run 01, then 02 and 03
+jupyter notebook notebooks/       # run 01, 02, 03 and 04 in order
+python scripts/build_site_data.py # update the website data
 ```
 No API key is needed, because the TMDB data is already in the repository.
 
